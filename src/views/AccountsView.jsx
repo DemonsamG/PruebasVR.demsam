@@ -1,13 +1,13 @@
 /*
  * ============================================================================
- * 🎬 EPISODIO: Vista "Cuentas" del Panel Administrativo — src/views/AccountsView.jsx
+ * EPISODIO: Vista "Cuentas" del Panel Administrativo — src/views/AccountsView.jsx
  * ============================================================================
  *
  * ¡Hola y bienvenido a este episodio! Hoy vamos a construir y entender paso a paso
  * el formulario que permite crear nuevas cuentas de administradores y bibliotecarios
  * dentro del portal administrativo de BiblioVR (Museo Virtual Wixárika).
  *
- * 📌 ¿QUÉ HACE ESTE ARCHIVO Y POR QUÉ EXISTE EN BIBLIOVR?
+ * ¿QUÉ HACE ESTE ARCHIVO Y POR QUÉ EXISTE EN BIBLIOVR?
  * En una biblioteca pública no queremos que cualquier persona en internet pueda
  * registrarse libremente como administrador y editar el catálogo de libros.
  * Por eso NO existe un registro abierto al público: solo alguien que ya inició
@@ -19,7 +19,7 @@
  * administradores, este archivo vuelve a verificar el permiso al inicio y muestra
  * un aviso en lugar del formulario si alguien sin permiso llegara hasta aquí.
  *
- * 🧠 CONCEPTOS CLAVE QUE VAS A APRENDER AQUÍ:
+ * CONCEPTOS CLAVE QUE VAS A APRENDER AQUÍ:
  * 1. React Hooks (`useState`) para manejar estado de formulario, carga (`loading`)
  *    y mensajes de respuesta (`result`).
  * 2. Consumo de Contexto (`useAuth`) para leer al usuario conectado y su perfil
@@ -33,7 +33,7 @@
  *    con `async / await`, `try / catch / finally` y `e.preventDefault()`.
  * 6. Accesibilidad básica (`role="alert"` vs `role="status"`, `autoComplete`, `<label>`).
  *
- * 🔗 ¿CÓMO SE CONECTA CON EL RESTO DEL PROYECTO?
+ * ¿CÓMO SE CONECTA CON EL RESTO DEL PROYECTO?
  * - Lo renderiza `src/App.jsx` dentro de `<AdminLayout>` cuando la pestaña activa
  *   del panel administrativo es `'accounts'`.
  * - Lee la sesión actual desde `src/context/AuthContext.jsx` usando `useAuth()`.
@@ -107,7 +107,7 @@ export function AccountsView() {
   // --------------------------------------------------------------------------
   // 4. MANEJADORES DE EVENTOS (ACTUALIZACIÓN DE CAMPOS Y ENVÍO)
   // --------------------------------------------------------------------------
-  // 💡 TRUCO DE JAVASCRIPT (Currificación / función que devuelve otra función):
+  // TRUCO DE JAVASCRIPT (Currificación / función que devuelve otra función):
   // Al escribir `onChange={update('email')}`, `update('email')` devuelve la función `(e) => ...`
   // que React ejecutará cada vez que el usuario teclee algo en ese input.
   // Dentro de `setForm`, usamos la forma funcional `(f) => ({ ...f, [field]: e.target.value })`:

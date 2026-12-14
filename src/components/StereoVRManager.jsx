@@ -1,6 +1,6 @@
 /**
  * ============================================================================
- * 🎬 EPISODIO TUTORIAL: Renderizado Estereoscópico Side-by-Side y Shader Cardboard en Three.js
+ * EPISODIO TUTORIAL: Renderizado Estereoscópico Side-by-Side y Shader Cardboard en Three.js
  * Archivo: src/components/StereoVRManager.jsx
  * Proyecto: Museo Virtual Wixárika (BiblioVR)
  * ============================================================================

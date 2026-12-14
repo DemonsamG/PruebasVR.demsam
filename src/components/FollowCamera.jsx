@@ -1,6 +1,6 @@
 /**
  * ============================================================================
- * 🎬 EPISODIO TUTORIAL: Cámara de Seguimiento Suave y Vistas Fijas en 2D y WebXR
+ * EPISODIO TUTORIAL: Cámara de Seguimiento Suave y Vistas Fijas en 2D y WebXR
  * Archivo: src/components/FollowCamera.jsx
  * Proyecto: Museo Virtual Wixárika (BiblioVR)
  * ============================================================================

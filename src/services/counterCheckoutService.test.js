@@ -1,6 +1,6 @@
 /**
  * ============================================================================
- * 🎬 EPISODIO TUTORIAL: Pruebas del Carrito de Apartado para Mostrador
+ * EPISODIO TUTORIAL: Pruebas del Carrito de Apartado para Mostrador
  * Archivo: src/services/counterCheckoutService.test.js
  * Proyecto: Museo Virtual Wixárika (BiblioVR)
  * ============================================================================
@@ -8,7 +8,7 @@
  * ¡Hola! Bienvenido a este episodio donde probamos el "carrito de biblioteca"
  * del Museo Virtual Wixárika (BiblioVR), desarrollado en el Sprint 5.
  *
- * 📌 ¿QUÉ HACE ESTE ARCHIVO Y POR QUÉ EXISTE?
+ * ¿QUÉ HACE ESTE ARCHIVO Y POR QUÉ EXISTE?
  * Cuando un visitante recorre las salas del museo virtual en la Biblioteca
  * Pública Profesor Solón Argüello, puede apartar libros que le llamaron la
  * atención para pedirlos en físico al llegar al mostrador usando un folio
@@ -21,7 +21,7 @@
  *   5. Los componentes suscritos (como el contador del botón o el modal de mostrador)
  *      reciben notificación inmediata cada vez que la lista cambia.
  *
- * 🧠 CONCEPTOS CLAVE QUE VAS A APRENDER AQUÍ:
+ * CONCEPTOS CLAVE QUE VAS A APRENDER AQUÍ:
  * - Vitest (`describe`, `it`, `expect`, `beforeEach`): cómo aislar pruebas que
  *   comparten estado en memoria/`sessionStorage` limpiando todo antes de cada test.
  * - Expresiones regulares con `.toMatch(/^SOLON-VR-\d+$/)`: validar un formato
@@ -31,7 +31,7 @@
  *   un callback con `subscribeRequestedBooks`, disparar un cambio, comprobar que
  *   se recibió la nueva lista y desuscribirse con `unsub()` para evitar fugas.
  *
- * 🔗 ¿CÓMO SE CONECTA CON EL RESTO DEL PROYECTO?
+ * ¿CÓMO SE CONECTA CON EL RESTO DEL PROYECTO?
  * - Prueba todas las funciones exportadas por `src/services/counterCheckoutService.js`.
  * - Respalda directamente la interfaz de `RecommendedBooksPanel.jsx` (botón de
  *   apartar/quitar libro) y `CounterCheckoutModal.jsx` (ticket final con folio

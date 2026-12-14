@@ -1,14 +1,14 @@
 #!/usr/bin/env node
 /**
  * ============================================================================
- * 🎬 BIENVENIDOS AL TUTORIAL: GENERADOR PROCEDURAL DEL MUSEO WIXÁRIKA v16 (.GLB)
+ * BIENVENIDOS AL TUTORIAL: GENERADOR PROCEDURAL DEL MUSEO WIXÁRIKA v16 (.GLB)
  * ============================================================================
  *
  * ¡Hola! Si alguna vez te preguntaste cómo se modifica y enriquece un escenario
  * 3D completo (un archivo `.glb`) directamente desde código JavaScript sin abrir
  * Blender a mano cada vez, este archivo es la clase magistral perfecta.
  *
- * 📌 ¿QUÉ HACE ESTE ARCHIVO Y POR QUÉ EXISTE EN BIBLIOVR?
+ * ¿QUÉ HACE ESTE ARCHIVO Y POR QUÉ EXISTE EN BIBLIOVR?
  * Este script de Node.js toma el modelo 3D base `public/museo_wixarika_v15.glb`
  * (sin modificar ni tocar las versiones anteriores v14 y v15) y genera una nueva
  * versión lista para producción: `public/museo_wixarika_v16.glb`.
@@ -19,7 +19,7 @@
  * las mesas del Museo Virtual Wixárika (pensado para visitantes de biblioteca,
  * incluidos adultos mayores, por eso cuidamos mucho la legibilidad y contraste).
  *
- * 🧠 CONCEPTOS CLAVE QUE APRENDERÁS EN ESTE EPISODIO:
+ * CONCEPTOS CLAVE QUE APRENDERÁS EN ESTE EPISODIO:
  * 1. Node.js moderno (ESM): módulos `fs`, `path`, `fileURLToPath` y manejo de
  *    datos binarios con `Buffer` y `TypedArray`.
  * 2. Anatomía interna del formato glTF 2.0 binario (`.glb`):
@@ -36,7 +36,7 @@
  * 4. Geometría 3D en una sala circular: cómo ubicar objetos con coordenadas
  *    polares `(radio * cos(θ), altura Y, radio * sin(θ))` mirando hacia el centro.
  *
- * 🔗 ¿CÓMO SE CONECTA CON EL RESTO DEL PROYECTO?
+ * ¿CÓMO SE CONECTA CON EL RESTO DEL PROYECTO?
  * - Entrada: lee `public/museo_wixarika_v15.glb` y 4 texturas en `public/texturas/`.
  * - Salida: escribe `public/museo_wixarika_v16.glb`.
  * - Consumo en la app: `src/services/museumModelLoader.js` descarga este `.glb`
@@ -48,7 +48,7 @@
  *     * `boton_bienvenida_acerca_de` y `boton_bienvenida_menu` -> anclas vacías
  *       donde `WixarikaWallButtons.jsx` monta botones 2D accesibles.
  *
- * 🏛️ RESUMEN DE CAMBIOS IMPLEMENTADOS (PROPUESTA 1 + MEJORAS v16):
+ * RESUMEN DE CAMBIOS IMPLEMENTADOS (PROPUESTA 1 + MEJORAS v16):
  * Implementa la Propuesta 1 en la sección de Bienvenida / Kalihuey (+Z),
  * ubicada detrás del menú flotante (Z = 3.75m) sin ninguna colisión:
  *

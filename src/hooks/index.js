@@ -1,5 +1,5 @@
 /* ============================================================================
- * 🎬 EPISODIO: El "archivo barril" (barrel file) de los hooks personalizados
+ * EPISODIO: El "archivo barril" (barrel file) de los hooks personalizados
  * Archivo: src/hooks/index.js
  * Proyecto: Museo Virtual Wixárika (BiblioVR)
  * ============================================================================

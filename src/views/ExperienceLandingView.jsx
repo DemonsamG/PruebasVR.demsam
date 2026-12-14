@@ -1,6 +1,6 @@
 /*
  * ============================================================================
- * 🎬 EPISODIO: src/views/ExperienceLandingView.jsx — LA PORTADA DE BIENVENIDA
+ * EPISODIO: src/views/ExperienceLandingView.jsx — LA PORTADA DE BIENVENIDA
  * ============================================================================
  * ¡Hola y bienvenido a este episodio del Museo Virtual Wixárika (BiblioVR)!
  *
@@ -65,7 +65,7 @@ import { ExperienceSelector } from '../components/ExperienceSelector.jsx';
  * Van juntos sobre una franja clara, arriba a la izquierda, en la misma fila que "Iniciar sesión".
  * La altura se ajusta por logo para que todos se vean del mismo tamaño (cada imagen trae distinto margen).
  *
- * 💡 BUENA PRÁCTICA: Exportamos este arreglo como constante (`export const`) para
+ * BUENA PRÁCTICA: Exportamos este arreglo como constante (`export const`) para
  * mantener el orden oficial de las instituciones en un solo lugar, reutilizarlo en
  * `.map()` y permitir que los tests unitarios verifiquen que están los 4 logos.
  * Cada objeto describe:

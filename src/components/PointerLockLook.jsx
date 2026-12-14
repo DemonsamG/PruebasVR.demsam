@@ -1,5 +1,5 @@
 /* ============================================================================
- * 🎬 EPISODIO: Cámara en primera persona "tipo videojuego" con Pointer Lock
+ * EPISODIO: Cámara en primera persona "tipo videojuego" con Pointer Lock
  * Archivo: src/components/PointerLockLook.jsx
  * Proyecto: Museo Virtual Wixárika (BiblioVR)
  * ============================================================================

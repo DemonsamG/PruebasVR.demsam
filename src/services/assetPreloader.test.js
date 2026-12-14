@@ -1,6 +1,6 @@
 /**
  * ============================================================================
- * 🎬 EPISODIO TUTORIAL: Pruebas de Precarga de Imágenes y Videos
+ * EPISODIO TUTORIAL: Pruebas de Precarga de Imágenes y Videos
  * Archivo: src/services/assetPreloader.test.js
  * Proyecto: Museo Virtual Wixárika (BiblioVR)
  * ============================================================================
@@ -8,7 +8,7 @@
  * ¡Hola! Bienvenido a este episodio donde aprendemos a escribir y leer pruebas
  * unitarias reales con Vitest dentro de BiblioVR.
  *
- * 📌 ¿QUÉ HACE ESTE ARCHIVO Y POR QUÉ EXISTE?
+ * ¿QUÉ HACE ESTE ARCHIVO Y POR QUÉ EXISTE?
  * En nuestro Museo Virtual Wixárika, los visitantes abren paneles 3D llenos de
  * imágenes (platillos gastronómicos, obras textiles, miniaturas de YouTube,
  * pósters de video y portadas de libros) y también reproducen videos culturales.
@@ -22,7 +22,7 @@
  *   3. Dos formas distintas de escribir la misma ruta (`./x` y `/x`) se
  *      conviertan a la misma dirección absoluta y compartan caché.
  *
- * 🧠 CONCEPTOS CLAVE QUE VAS A APRENDER AQUÍ:
+ * CONCEPTOS CLAVE QUE VAS A APRENDER AQUÍ:
  * - Vitest (`describe`, `it`, `expect`): cómo organizar una suite de pruebas
  *   con un bloque agrupador (`describe`), casos individuales (`it`) y
  *   aserciones o comprobaciones (`expect`).
@@ -35,7 +35,7 @@
  * - Normalización de URLs para caché HTTP: por qué `./videos/a.jpg` y
  *   `/videos/a.jpg` deben resolverse igual.
  *
- * 🔗 ¿CÓMO SE CONECTA CON EL RESTO DEL PROYECTO?
+ * ¿CÓMO SE CONECTA CON EL RESTO DEL PROYECTO?
  * - Prueba directamente las funciones exportadas por `src/services/assetPreloader.js`.
  * - Indirectamente valida que los catálogos de obras, gastronomía, videos y
  *   portadas que consume `assetPreloader.js` sigan exponiendo sus rutas válidas.

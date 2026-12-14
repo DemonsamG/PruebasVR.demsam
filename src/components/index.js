@@ -1,12 +1,12 @@
 /**
  * ============================================================================
- * 🎬 EPISODIO: El "Archivo Barril" de Componentes (src/components/index.js)
+ * EPISODIO: El "Archivo Barril" de Componentes (src/components/index.js)
  * ============================================================================
  *
  * ¡Hola! Bienvenido a este episodio del recorrido por el código de
  * **BiblioVR (Museo Virtual Wixárika)**.
  *
- * 📌 ¿Qué hace este archivo y por qué existe?
+ * ¿Qué hace este archivo y por qué existe?
  * En proyectos grandes de React y 3D terminamos teniendo decenas de archivos
  * dentro de una misma carpeta (`src/components/`). Si otro archivo necesitara
  * importar cinco componentes, tendría que escribir cinco líneas largas con la
@@ -18,7 +18,7 @@
  * Virtual (WebXR) y la interfaz Wixárika. Así, cualquier módulo puede importar
  * varios componentes desde `'./components'` en una sola línea limpia.
  *
- * 🧠 Conceptos clave que aprendes aquí:
+ * Conceptos clave que aprendes aquí:
  * - **Módulos ES (ES Modules)**: cómo funciona la sintaxis `export * from '...'`
  *   para re-exportar todo lo que otro archivo exporta con nombre (`export function`,
  *   `export const`, etc.).
@@ -26,7 +26,7 @@
  *   VR/estéreo y la interfaz de usuario en piezas independientes pero fáciles
  *   de consumir juntas.
  *
- * 🔗 ¿Cómo se conecta con el resto del proyecto?
+ * ¿Cómo se conecta con el resto del proyecto?
  * - Re-exporta los componentes de escena 3D y WebXR que viven en esta misma
  *   carpeta (`src/components/`).
  * - También re-exporta el sub-barril `src/components/wixarika/index.js`, que

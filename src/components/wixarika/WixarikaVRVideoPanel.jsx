@@ -1,5 +1,5 @@
 /* ============================================================================
- * 🎬 EPISODIO TUTORIAL — WixarikaVRVideoPanel.jsx
+ * EPISODIO TUTORIAL — WixarikaVRVideoPanel.jsx
  * ============================================================================
  * ¡Hola y bienvenido a este episodio de BiblioVR / Museo Virtual Wixárika!
  *

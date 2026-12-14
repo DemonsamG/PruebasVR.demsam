@@ -1,6 +1,6 @@
 /**
  * ============================================================================
- * 🎬 EPISODIO TUTORIAL: Construyendo la Escena 3D y WebXR Completa con React Three Fiber
+ * EPISODIO TUTORIAL: Construyendo la Escena 3D y WebXR Completa con React Three Fiber
  * Archivo: src/components/Scene.jsx
  * Proyecto: Museo Virtual Wixárika (BiblioVR)
  * ============================================================================

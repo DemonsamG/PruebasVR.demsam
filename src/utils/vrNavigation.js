@@ -1,5 +1,5 @@
 /* ============================================================================
- * 🎬 EPISODIO: Brújula 3D y giro más corto en Three.js (Trigonometría fácil)
+ * EPISODIO: Brújula 3D y giro más corto en Three.js (Trigonometría fácil)
  * Archivo: src/utils/vrNavigation.js
  * Proyecto: Museo Virtual Wixárika (BiblioVR)
  * ============================================================================

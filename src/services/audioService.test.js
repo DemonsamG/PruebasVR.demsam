@@ -1,6 +1,6 @@
 /**
  * ============================================================================
- * 🎬 EPISODIO TUTORIAL: Pruebas de Audio 3D, Música Cultural y Desbloqueo iOS
+ * EPISODIO TUTORIAL: Pruebas de Audio 3D, Música Cultural y Desbloqueo iOS
  * Archivo: src/services/audioService.test.js
  * Proyecto: Museo Virtual Wixárika (BiblioVR)
  * ============================================================================
@@ -10,7 +10,7 @@
  * con videos y desbloqueo de iOS Safari— ¡sin necesitar bocinas ni archivos
  * MP3 reales durante la prueba!
  *
- * 📌 ¿QUÉ HACE ESTE ARCHIVO Y POR QUÉ EXISTE?
+ * ¿QUÉ HACE ESTE ARCHIVO Y POR QUÉ EXISTE?
  * El servicio `audioService.js` (`SoundFX`) controla dos capas sonoras en
  * BiblioVR / Museo Virtual Wixárika:
  *   1. Sonidos cortos de interfaz (`playClick`, `playHover`) hechos con Web Audio API.
@@ -28,7 +28,7 @@
  *     elemento `<audio>` en silencio sin dejar sonando la música ni mentir sobre
  *     el estado en la UI.
  *
- * 🧠 CONCEPTOS CLAVE QUE VAS A APRENDER AQUÍ:
+ * CONCEPTOS CLAVE QUE VAS A APRENDER AQUÍ:
  * - Clase doble de prueba (*Fake*): `class FakeAudio` reemplaza temporalmente a
  *   `globalThis.Audio` con una versión en memoria que simula `.play()`, `.pause()`
  *   y un sistema de eventos (`addEventListener` / `emit`).
@@ -41,7 +41,7 @@
  * - `.toEqual(...)` vs `.toBe(...)`: `.toEqual` compara el contenido profundo de
  *   arreglos/objetos (como `[false, true, false]`), mientras `.toBe` compara igualdad estricta.
  *
- * 🔗 ¿CÓMO SE CONECTA CON EL RESTO DEL PROYECTO?
+ * ¿CÓMO SE CONECTA CON EL RESTO DEL PROYECTO?
  * - Prueba directamente el singleton `SoundFX` y la constante `AMBIENT_TRACK_URL`
  *   de `src/services/audioService.js`.
  * - Respalda el botón de Audio Cultural de `WixarikaWelcomeDashboard.jsx`, la

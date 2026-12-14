@@ -1,5 +1,5 @@
 /* ============================================================================
- * 🎬 EPISODIO: Validar códigos ISBN, autocompletar libros con API y traducir errores
+ * EPISODIO: Validar códigos ISBN, autocompletar libros con API y traducir errores
  * Archivo: src/utils/isbn.js
  * Proyecto: Museo Virtual Wixárika (BiblioVR)
  * ============================================================================

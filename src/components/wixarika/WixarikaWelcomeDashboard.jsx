@@ -1,12 +1,12 @@
 /*
  * ============================================================================
- * 🎬 EPISODIO TUTORIAL: WixarikaWelcomeDashboard.jsx — EL MENÚ PRINCIPAL 3D DE BIBLIOVR
+ * EPISODIO TUTORIAL: WixarikaWelcomeDashboard.jsx — EL MENÚ PRINCIPAL 3D DE BIBLIOVR
  * ============================================================================
  *
  * ¡Hola y bienvenidos a este recorrido paso a paso por uno de los componentes
  * más importantes y completos del Museo Virtual Wixárika (BiblioVR)!
  *
- * 📌 ¿QUÉ HACE ESTE ARCHIVO Y POR QUÉ EXISTE?
+ * ¿QUÉ HACE ESTE ARCHIVO Y POR QUÉ EXISTE?
  * Imagina que entras al Kalihuey Sagrado (el templo ceremonial 3D de nuestro
  * museo) y frente a ti flota un tablero monumental de cantera clara y oro
  * bruñido. Ese tablero es `WixarikaWelcomeDashboard`: el ÚNICO menú flotante
@@ -22,7 +22,7 @@
  *      con portadas, paginación y un diálogo seguro antes de abrir enlaces externos.
  *   5. Leer el Manual de Uso (para 2D y VR) y conocer al equipo de Desarrolladores.
  *
- * 🧠 CONCEPTOS CLAVE QUE VAS A APRENDER AQUÍ DESDE CERO:
+ * CONCEPTOS CLAVE QUE VAS A APRENDER AQUÍ DESDE CERO:
  *   - React: `useState` (memoria interna), `useRef` (referencias directas a
  *     objetos 3D), `useEffect` (efectos secundarios, suscripciones y limpieza),
  *     `useCallback` (memorizar funciones) y renderizado condicional de sub-vistas.
@@ -39,7 +39,7 @@
  *   - Diseño en cuadrícula 3D (`panelGrid.js`): usar filas (`gridRows`) y
  *     columnas (`gridCols`) al estilo CSS Grid pero en metros dentro del espacio 3D.
  *
- * 🔗 ¿CÓMO SE CONECTA CON EL RESTO DEL PROYECTO?
+ * ¿CÓMO SE CONECTA CON EL RESTO DEL PROYECTO?
  *   - Lo monta la escena principal del museo pasándole `registerMesh` /
  *     `unregisterMesh`, `hoveredId`, `fuseProgress`, `vrMode` y callbacks de cierre.
  *   - Consume datos de `referencesData.js`, `developersData.js`,
@@ -95,7 +95,7 @@ import { VR_TUTORIAL_STEPS } from './WixarikaVRTutorialPanel.jsx';
 
 /**
  * ============================================================================
- * 📘 SUBCOMPONENTE 1: DashboardBookCover
+ * SUBCOMPONENTE 1: DashboardBookCover
  * ============================================================================
  * Renderiza la portada de un libro sobre un plano 3D cargando su imagen como
  * textura de Three.js de forma segura (sin romper la escena si falla la red).
@@ -230,7 +230,7 @@ export function DashboardBookCover({ url, title = '', width = 1.88, height = 2.6
 
 /**
  * ============================================================================
- * 🖼️ SUBCOMPONENTE 2: ReferenceCardImage
+ * SUBCOMPONENTE 2: ReferenceCardImage
  * ============================================================================
  * Renderiza la fotografía o portada de una fuente bibliográfica/etnográfica
  * dentro de cada tarjeta de la vista de Referencias.
@@ -327,7 +327,7 @@ function ReferenceCardImage({ url, width = 2.40, height = 1.28, frameColor = '#c
 
 /**
  * ============================================================================
- * 📚 CATÁLOGO OFICIAL DE REFERENCIAS ETNOGRÁFICAS Y BIBLIOGRÁFICAS
+ * CATÁLOGO OFICIAL DE REFERENCIAS ETNOGRÁFICAS Y BIBLIOGRÁFICAS
  * ============================================================================
  * Construye el diccionario `WIXARIKA_REFERENCES` agrupado por categoría
  * (`deidades`, `gastronomia`, `fiestas`, `videos`) a partir de las fuentes
@@ -416,7 +416,7 @@ export const formatReferenceLink = (link) => {
 
 /**
  * ============================================================================
- * 🔤 SUBCOMPONENTE 3: AutoFitText
+ * SUBCOMPONENTE 3: AutoFitText
  * ============================================================================
  * Texto 3D inteligente que reduce su tamaño poco a poco (multiplicando por 0.94
  * hasta llegar a `minScale`) si la altura real medida excede `maxHeight`.
@@ -472,7 +472,7 @@ function AutoFitText({ children, fontSize, maxHeight, minScale = 0.7, onHeight, 
 
 /**
  * ============================================================================
- * 📐 CONSTANTES DE MAQUETACIÓN Y SUBCOMPONENTE 4: ReferenceCardBody
+ * CONSTANTES DE MAQUETACIÓN Y SUBCOMPONENTE 4: ReferenceCardBody
  * ============================================================================
  * Construye el cuerpo vertical de una tarjeta de referencia (entre el borde superior
  * de la tarjeta y el botón inferior "Ver fuente").
@@ -601,7 +601,7 @@ function ReferenceCardBody({ item, imageUrl, fallbackIcon }) {
 
 /**
  * ============================================================================
- * 📄 SUBCOMPONENTE 5: ReferenceCardText
+ * SUBCOMPONENTE 5: ReferenceCardText
  * ============================================================================
  * Apila verticalmente el título (cita), la referencia APA 7 y opcionalmente el dominio
  * del enlace. Mide la altura real de cada bloque con `onSync` de troika y coloca el
@@ -712,7 +712,7 @@ function ReferenceCardText({ title, reference, link, top = 0, width = 2.36, maxH
 
 /**
  * ============================================================================
- * 🏛️ ESTACIONES CULTURALES OFICIALES (DEFAULT_CULTURAL_STATIONS)
+ * ESTACIONES CULTURALES OFICIALES (DEFAULT_CULTURAL_STATIONS)
  * ============================================================================
  * Arreglo exportado con la metadata de los tres pabellones principales del
  * Museo Virtual Wixárika (Deidades, Gastronomía y Fiestas y Ritos).
@@ -763,7 +763,7 @@ export const DEFAULT_CULTURAL_STATIONS = [
 
 /**
  * ============================================================================
- * 👩‍💻 SUBCOMPONENTE 6: DeveloperCard
+ * SUBCOMPONENTE 6: DeveloperCard
  * ============================================================================
  * Tarjeta informativa no interactiva de un integrante del equipo de desarrollo
  * (muestra avatar genérico, nombre, correo electrónico y usuario de GitHub).
@@ -850,7 +850,7 @@ function DeveloperCard({ developer, index, position = [0, 0, 0], width = DEVELOP
 
 /**
  * ============================================================================
- * 🟧 SUBCOMPONENTE 7: DashboardTile
+ * SUBCOMPONENTE 7: DashboardTile
  * ============================================================================
  * Tarjeta-botón interactiva de gran formato usada en el menú principal y en la
  * vista "Acerca de / Referencias".
@@ -1003,7 +1003,7 @@ function DashboardTile({
 
 /**
  * ============================================================================
- * 🏛️ COMPONENTE PRINCIPAL: WixarikaWelcomeDashboard
+ * COMPONENTE PRINCIPAL: WixarikaWelcomeDashboard
  * ============================================================================
  * Menú Principal Flotante Único del Museo Virtual Wixárika (BiblioVR).
  *
@@ -1064,7 +1064,7 @@ export function WixarikaWelcomeDashboard({
   }, [registerMesh, unregisterMesh]);
 
   // --------------------------------------------------------------------------
-  // 🧭 1. ESTADO DE NAVEGACIÓN INTERNA Y DIMENSIONES DEL TABLERO
+  // 1. ESTADO DE NAVEGACIÓN INTERNA Y DIMENSIONES DEL TABLERO
   // --------------------------------------------------------------------------
   // Controla cuál de las 7 sub-vistas está activa dentro del mismo tablero:
   // 'home' | 'about' | 'references_detail' | 'videos' | 'books' | 'developers' | 'manual'
@@ -1094,7 +1094,7 @@ export function WixarikaWelcomeDashboard({
   }, [onClose]);
 
   // --------------------------------------------------------------------------
-  // 📚 2. ESTADO Y CARGA DE LIBROS (SUPABASE + RESPALDO LOCAL)
+  // 2. ESTADO Y CARGA DE LIBROS (SUPABASE + RESPALDO LOCAL)
   // --------------------------------------------------------------------------
   // Arrancamos inmediatamente con los libros locales para que la interfaz nunca se vea vacía.
   const [loadedBooks, setLoadedBooks] = useState(_books || DEFAULT_WIXARIKA_BOOKS);
@@ -1132,7 +1132,7 @@ export function WixarikaWelcomeDashboard({
   }, [totalBooks]);
 
   // --------------------------------------------------------------------------
-  // 🎬 3. ESTADO DE VIDEOS CULTURALES Y AUDIO AMBIENTAL
+  // 3. ESTADO DE VIDEOS CULTURALES Y AUDIO AMBIENTAL
   // --------------------------------------------------------------------------
   // Índice del video documental seleccionado y resolución preferida ('720p' por defecto).
   const [videoIndex, setVideoIndex] = useState(0);
@@ -1189,7 +1189,7 @@ export function WixarikaWelcomeDashboard({
   }, []);
 
   // --------------------------------------------------------------------------
-  // 🔗 4. DIÁLOGO DE CONFIRMACIÓN ANTES DE ABRIR ENLACES EXTERNOS
+  // 4. DIÁLOGO DE CONFIRMACIÓN ANTES DE ABRIR ENLACES EXTERNOS
   // --------------------------------------------------------------------------
   // Guarda `{ url, title }` cuando el visitante pulsa "Ver fuente", mostrando un aviso antes de salir de BiblioVR.
   const [pendingLink, setPendingLink] = useState(null);
@@ -1216,7 +1216,7 @@ export function WixarikaWelcomeDashboard({
   }, [pendingLink, registerMesh, unregisterMesh]);
 
   // --------------------------------------------------------------------------
-  // 📖 5. ESTADO Y PAGINACIÓN DE LA VISTA DE REFERENCIAS (2 CARDS POR PÁGINA)
+  // 5. ESTADO Y PAGINACIÓN DE LA VISTA DE REFERENCIAS (2 CARDS POR PÁGINA)
   // --------------------------------------------------------------------------
   // Categoría activa ('deidades', 'gastronomia', 'fiestas' o 'videos') y página actual (empieza en 0).
   const [activeRefCategory, setActiveRefCategory] = useState('deidades');
@@ -1259,7 +1259,7 @@ export function WixarikaWelcomeDashboard({
   })();
 
   // --------------------------------------------------------------------------
-  // 🎨 6. RENDERIZADO 3D DEL CONTENEDOR BASE + TODAS LAS SUB-VISTAS
+  // 6. RENDERIZADO 3D DEL CONTENEDOR BASE + TODAS LAS SUB-VISTAS
   // --------------------------------------------------------------------------
   return (
     // `<group>` raíz: posiciona y rota todo el tablero monumental como una sola unidad en la escena 3D.

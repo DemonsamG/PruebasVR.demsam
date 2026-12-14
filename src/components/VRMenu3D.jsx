@@ -1,5 +1,5 @@
 /* ============================================================================
- * 🎬 TUTORIAL BIBLIOVR — EPISODIO: MENÚ ESPACIAL 3D Y APUNTADOR VR (`VRMenu3D.jsx`)
+ * TUTORIAL BIBLIOVR — EPISODIO: MENÚ ESPACIAL 3D Y APUNTADOR VR (`VRMenu3D.jsx`)
  * ============================================================================
  *
  * ¡Hola y bienvenido/a! En este archivo vamos a construir paso a paso uno de
@@ -7,7 +7,7 @@
  * (BiblioVR): el **Menú Flotante 3D para Realidad Virtual** junto con su
  * **retícula (mira/apuntador) interactiva**.
  *
- * 📌 ¿QUÉ HACE ESTE ARCHIVO Y POR QUÉ EXISTE EN BIBLIOVR?
+ * ¿QUÉ HACE ESTE ARCHIVO Y POR QUÉ EXISTE EN BIBLIOVR?
  * Cuando una persona visitante de la biblioteca (incluyendo adultos mayores)
  * se coloca un visor de Realidad Virtual (como Meta Quest, Google Cardboard o
  * un Homido Grab con celular), YA NO puede hacer clic en los botones HTML 2D
@@ -26,7 +26,7 @@
  *      del Bocho, las cámaras, la iluminación del cielo y abrir el Catálogo de
  *      Libros Wixárika de la Biblioteca Solón Argüello.
  *
- * 🧠 CONCEPTOS CLAVE QUE VAS A APRENDER AQUÍ DESDE CERO:
+ * CONCEPTOS CLAVE QUE VAS A APRENDER AQUÍ DESDE CERO:
  *   - **React Hooks**: `useState` (estado visual), `useRef` (valores que no
  *     disparan re-render y referencias a objetos 3D), `useEffect` (eventos del
  *     navegador/WebXR y limpieza), `useCallback` (memorizar funciones).
@@ -41,7 +41,7 @@
  *     táctiles (`pointerdown`/`touchstart`), antirrebote (*debounce*) y
  *     `renderOrder` + `depthTest={false}` para que la mira nunca quede tapada.
  *
- * 🔗 ¿CÓMO SE CONECTA CON EL RESTO DEL PROYECTO?
+ * ¿CÓMO SE CONECTA CON EL RESTO DEL PROYECTO?
  *   - Lo renderiza `src/components/Scene.jsx` únicamente cuando `vrMode` es
  *     `true`, pasándole el estado y los setters del recorrido del auto,
  *     cámaras, iluminación y las referencias `cameraRigRef` y `onRecenterRef`.
@@ -244,7 +244,7 @@ export function VRMenu3D({
   const lastTriggerTime = useRef(0);
 
   // --- VECTORES TEMPORALES REUTILIZABLES (BUENA PRÁCTICA PRO DE THREE.JS) ---
-  // 💡 TRUCO DE RENDIMIENTO: En Realidad Virtual corremos a 60-90 FPS. Si hiciéramos
+  // TRUCO DE RENDIMIENTO: En Realidad Virtual corremos a 60-90 FPS. Si hiciéramos
   // `new THREE.Vector3()` dentro de `useFrame`, crearíamos cientos de objetos por segundo
   // y el Garbage Collector del navegador causaría micro-tirones (mareo en VR).
   // Por eso los creamos UNA sola vez aquí y los sobrescribimos con `.set()` / `.copy()`.

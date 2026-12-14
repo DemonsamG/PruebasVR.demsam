@@ -1,6 +1,6 @@
 /**
  * ============================================================================
- * 🎬 EPISODIO TUTORIAL: Probando la geometría óptica del modo Visor VR (StereoVRManager)
+ * EPISODIO TUTORIAL: Probando la geometría óptica del modo Visor VR (StereoVRManager)
  * Archivo: src/components/StereoVRManager.test.js
  * Proyecto: Museo Virtual Wixárika (BiblioVR)
  * ============================================================================

@@ -1,6 +1,6 @@
 /*
  * ============================================================================
- * 🎬 EPISODIO: src/views/index.js — EL ARCHIVO "BARRIL" DE LA CARPETA DE VISTAS
+ * EPISODIO: src/views/index.js — EL ARCHIVO "BARRIL" DE LA CARPETA DE VISTAS
  * ============================================================================
  * ¡Hola y bienvenido a este mini-episodio de arquitectura en JavaScript!
  *

@@ -1,6 +1,6 @@
 /**
  * ============================================================================
- * 🎬 EPISODIO TUTORIAL: Cómo Dibujar Menús y Paneles 3D Siempre Encima de la Escena
+ * EPISODIO TUTORIAL: Cómo Dibujar Menús y Paneles 3D Siempre Encima de la Escena
  * Archivo: src/components/DrawOnTop.jsx
  * Proyecto: Museo Virtual Wixárika (BiblioVR)
  * ============================================================================

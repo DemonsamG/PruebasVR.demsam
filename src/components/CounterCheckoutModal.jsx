@@ -1,6 +1,6 @@
 /**
  * ============================================================================
- * 🎬 EPISODIO TUTORIAL: Modal de Pase de Entrega y Folio de Mostrador (Flujo Lector)
+ * EPISODIO TUTORIAL: Modal de Pase de Entrega y Folio de Mostrador (Flujo Lector)
  * Archivo: src/components/CounterCheckoutModal.jsx
  * Proyecto: Museo Virtual Wixárika (BiblioVR)
  * ============================================================================

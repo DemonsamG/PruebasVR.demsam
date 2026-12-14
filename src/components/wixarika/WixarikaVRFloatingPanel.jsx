@@ -1,5 +1,5 @@
 /* ============================================================================
- * 🎬 EPISODIO TUTORIAL: WixarikaVRFloatingPanel.jsx — Paneles Flotantes en 3D
+ * EPISODIO TUTORIAL: WixarikaVRFloatingPanel.jsx — Paneles Flotantes en 3D
  * ============================================================================
  *
  * ¡Hola y bienvenidos a este archivo del Museo Virtual Wixárika (BiblioVR)!

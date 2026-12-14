@@ -1,5 +1,5 @@
 /* ============================================================================
- * 🎬 EPISODIO: Re-exportar un servicio desde `utils/` (Patrón Fachada / Alias)
+ * EPISODIO: Re-exportar un servicio desde `utils/` (Patrón Fachada / Alias)
  * Archivo: src/utils/sound.js
  * Proyecto: Museo Virtual Wixárika (BiblioVR)
  * ============================================================================

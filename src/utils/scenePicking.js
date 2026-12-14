@@ -1,5 +1,5 @@
 /* ============================================================================
- * 🎬 EPISODIO: Raycasting en Three.js — ¿Qué objeto 3D está tocando tu clic?
+ * EPISODIO: Raycasting en Three.js — ¿Qué objeto 3D está tocando tu clic?
  * Archivo: src/utils/scenePicking.js
  * Proyecto: Museo Virtual Wixárika (BiblioVR)
  * ============================================================================

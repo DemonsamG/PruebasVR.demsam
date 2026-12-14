@@ -1,6 +1,6 @@
 /*
  * ============================================================================
- * 🎬 EPISODIO: src/App.jsx — EL DIRECTOR DE ORQUESTA DE BIBLIOVR
+ * EPISODIO: src/App.jsx — EL DIRECTOR DE ORQUESTA DE BIBLIOVR
  * ============================================================================
  * ¡Hola y bienvenido a este recorrido código por código!
  *
@@ -101,7 +101,7 @@ import { requestMotionPermission, MOTION_PERMISSION_DENIED_MESSAGE } from './uti
  * Integra la experiencia 3D/VR del Museo Wixárika con el Panel Lateral de Libros Recomendados (Sprint 3)
  * y el Portal de Gestión Administrativa BiblioVR.
  *
- * 💡 TRUCO DE REACT: ¿Por qué existe `AppContent` separado de `App`?
+ * TRUCO DE REACT: ¿Por qué existe `AppContent` separado de `App`?
  * Porque abajo, `App` envuelve todo con `<AuthProvider>`. En React, un componente
  * solo puede consumir un contexto (llamar `useAuth()`) si está *dentro* de su Provider.
  */
@@ -147,7 +147,7 @@ function AppContent() {
   }, []);
 
   // Estado principal de vista: decide si mostramos el museo ('museum') o el portal administrativo ('admin').
-  // 💡 Pasamos una FUNCIÓN `() => ...` a useState (inicialización perezosa / lazy init):
+  // Pasamos una FUNCIÓN `() => ...` a useState (inicialización perezosa / lazy init):
   // así `checkIsAdminEndpoint()` solo se ejecuta en el primer render y no en cada actualización.
   const [viewMode, setViewMode] = useState(() => (checkIsAdminEndpoint() ? 'admin' : 'museum'));
   // Pestaña activa dentro del panel administrativo.
@@ -576,7 +576,7 @@ function AppContent() {
 
       {/* Barra de Controles Superior (No VR).
           Se pinta encima del lienzo 3D cuando el usuario está dentro de la experiencia 2D.
-          💡 TRUCO CSS MUY IMPORTANTE:
+          TRUCO CSS MUY IMPORTANTE:
           - `env(safe-area-inset-*)` respeta el "notch" o isla dinámica de celulares modernos.
           - `pointerEvents: 'none'` hace que la barra invisible NO bloquee clics ni arrastres en el 3D;
             luego cada botón individual activa `pointerEvents: 'auto'` para sí recibir clics. */}

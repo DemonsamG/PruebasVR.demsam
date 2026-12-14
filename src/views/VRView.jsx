@@ -1,6 +1,6 @@
 /*
  * ============================================================================
- * 🎬 EPISODIO: src/views/VRView.jsx — UNIENDO EL MUNDO 3D CON LA INTERFAZ 2D
+ * EPISODIO: src/views/VRView.jsx — UNIENDO EL MUNDO 3D CON LA INTERFAZ 2D
  * ============================================================================
  * ¡Hola y bienvenido a este episodio del Museo Virtual Wixárika (BiblioVR)!
  *
@@ -54,7 +54,7 @@ import { useVRControls } from '../hooks/useVRControls.js';
 /**
  * VRView - Vista principal de visualización 3D y entorno WebXR
  *
- * 💡 PATRÓN DE DISEÑO: "Smart Container" (Contenedor coordinador).
+ * PATRÓN DE DISEÑO: "Smart Container" (Contenedor coordinador).
  * Este componente no dibuja mallas 3D ni botones por sí mismo; su único rol
  * es obtener el estado centralizado desde `useVRControls()` y repartirlo como
  * props sincronizadas entre `<Scene />` y `<UIOverlay />`.

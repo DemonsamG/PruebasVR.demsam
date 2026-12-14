@@ -1,6 +1,6 @@
 /**
  * ============================================================================
- * 🎬 EPISODIO: PRUEBAS AUTOMATIZADAS DE LOS PENDIENTES DEL EQUIPO (BiblioVR)
+ * EPISODIO: PRUEBAS AUTOMATIZADAS DE LOS PENDIENTES DEL EQUIPO (BiblioVR)
  * Archivo: src/components/pendientesEquipo.test.js
  * ============================================================================
  *

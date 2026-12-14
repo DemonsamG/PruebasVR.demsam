@@ -1,5 +1,5 @@
 /* ============================================================================
- * 🎬 EPISODIO TUTORIAL: WixarikaVRCard.jsx — Tarjetas Informativas 3D en VR
+ * EPISODIO TUTORIAL: WixarikaVRCard.jsx — Tarjetas Informativas 3D en VR
  * ============================================================================
  *
  * ¡Hola! En este episodio vamos a recorrer paso a paso `WixarikaVRCard.jsx`,

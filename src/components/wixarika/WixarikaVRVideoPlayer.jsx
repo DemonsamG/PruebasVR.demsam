@@ -1,6 +1,6 @@
 /*
  * ============================================================================
- * 🎬 EPISODIO TUTORIAL: Reproductor de Video 3D en Realidad Virtual (BiblioVR)
+ * EPISODIO TUTORIAL: Reproductor de Video 3D en Realidad Virtual (BiblioVR)
  * Archivo: src/components/wixarika/WixarikaVRVideoPlayer.jsx
  * ============================================================================
  *

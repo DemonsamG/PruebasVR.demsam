@@ -1,6 +1,6 @@
 /*
  * ============================================================================
- * 🎬 EPISODIO: Selector de Experiencia VR vs 2D — src/components/ExperienceSelector.jsx
+ * EPISODIO: Selector de Experiencia VR vs 2D — src/components/ExperienceSelector.jsx
  * ============================================================================
  *
  * ¡Hola y bienvenido a este episodio! En BiblioVR (Museo Virtual Wixárika),
@@ -9,7 +9,7 @@
  * un Homido Grab / Cardboard) y otros simplemente usan una computadora de escritorio
  * o su teléfono en pantalla normal.
  *
- * 📌 ¿QUÉ HACE ESTE ARCHIVO Y POR QUÉ EXISTE EN BIBLIOVR?
+ * ¿QUÉ HACE ESTE ARCHIVO Y POR QUÉ EXISTE EN BIBLIOVR?
  * Este componente reutilizable ofrece las dos puertas de entrada al museo:
  * 1. **Experiencia VR (`'vr'`)**: inmersiva, controlada con la mirada o botón del visor.
  * 2. **Experiencia 2D (`'2d'`)**: directa en pantalla con mouse o dedo, sin visor.
@@ -27,7 +27,7 @@
  * NO es compatible (ej. una PC de escritorio sin visor), deshabilita la opción VR
  * y explica claramente por qué ("No compatible con este dispositivo").
  *
- * 🧠 CONCEPTOS CLAVE QUE VAS A APRENDER AQUÍ:
+ * CONCEPTOS CLAVE QUE VAS A APRENDER AQUÍ:
  * 1. UI guiada por datos (`EXPERIENCE_OPTIONS`): definir las opciones en un arreglo
  *    para no duplicar lógica entre la versión compacta y la versión en tarjetas.
  * 2. Custom Hook (`useVRSupport`) + Inyección opcional por prop (`vrSupport`)
@@ -39,7 +39,7 @@
  * 5. Trucos de Tailwind CSS: `group` + `group-hover:scale-105` para animar un hijo
  *    al pasar el mouse por el botón padre, y `pointer-events-none` en overlays.
  *
- * 🔗 ¿CÓMO SE CONECTA CON EL RESTO DEL PROYECTO?
+ * ¿CÓMO SE CONECTA CON EL RESTO DEL PROYECTO?
  * - Se usa en `src/views/ExperienceLandingView.jsx` (`variant="cards"`) como
  *   pantalla de bienvenida principal del museo.
  * - Se usa en `src/components/AdminLayout.jsx` (`variant="compact"`, `tone="dark"`)

@@ -1,6 +1,6 @@
 /**
  * ============================================================================
- * 🎬 EPISODIO TUTORIAL: Probando la Gestión de Libros (Autocompletar ISBN y Edición)
+ * EPISODIO TUTORIAL: Probando la Gestión de Libros (Autocompletar ISBN y Edición)
  * Archivo: src/views/BooksManagementView.test.jsx
  * Proyecto: Museo Virtual Wixárika (BiblioVR)
  * ============================================================================

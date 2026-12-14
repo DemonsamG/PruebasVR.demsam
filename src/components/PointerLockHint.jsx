@@ -1,13 +1,13 @@
 /**
  * ============================================================================
- * 🎬 EPISODIO: Píldora de Ayuda para Pointer Lock (PointerLockHint.jsx)
+ * EPISODIO: Píldora de Ayuda para Pointer Lock (PointerLockHint.jsx)
  * ============================================================================
  *
  * ¡Hola! En este episodio vamos a ver cómo guiamos a los visitantes que
  * exploran **BiblioVR (Museo Virtual Wixárika)** desde una computadora con
  * mouse (la llamada "Experiencia 2D").
  *
- * 📌 ¿Qué hace este archivo y por qué existe?
+ * ¿Qué hace este archivo y por qué existe?
  * En la Experiencia 2D de escritorio, la cámara funciona como en un videojuego
  * en primera persona usando la **Pointer Lock API** del navegador: cuando el
  * usuario hace clic en la escena 3D, el puntero del mouse se oculta ("se
@@ -22,7 +22,7 @@
  *   para no estorbar la vista del museo.
  * - En celulares o tabletas (sin mouse): no se muestra nunca.
  *
- * 🧠 Conceptos clave que aprendes aquí:
+ * Conceptos clave que aprendes aquí:
  * - **Pointer Lock API (`document.pointerLockElement` y evento `pointerlockchange`)**:
  *   cómo saber en JavaScript si el navegador tiene capturado el mouse o no.
  * - **Media Query `(pointer: fine)`**: cómo distinguir una PC con mouse/trackpad
@@ -35,7 +35,7 @@
  * - **Fragmentos de React (`<>...</>`)**: agrupar texto y etiquetas `<b>` sin
  *   agregar nodos innecesarios al DOM.
  *
- * 🔗 ¿Cómo se conecta con el resto del proyecto?
+ * ¿Cómo se conecta con el resto del proyecto?
  * - Se renderiza desde `src/App.jsx` únicamente cuando estamos en modo 2D y ya
  *   se cerró el tutorial inicial:
  *   `{experience !== null && !vrMode && !tutorialOpen && <PointerLockHint />}`.

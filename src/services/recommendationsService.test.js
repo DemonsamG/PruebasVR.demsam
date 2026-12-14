@@ -1,6 +1,6 @@
 /**
  * ============================================================================
- * 🎬 EPISODIO TUTORIAL: Pruebas de Recomendaciones Bibliográficas (Funciones Puras)
+ * EPISODIO TUTORIAL: Pruebas de Recomendaciones Bibliográficas (Funciones Puras)
  * Archivo: src/services/recommendationsService.test.js
  * Proyecto: Museo Virtual Wixárika (BiblioVR)
  * ============================================================================
@@ -9,7 +9,7 @@
  * "funciones puras" son el sueño de cualquier desarrollador cuando toca
  * escribir pruebas unitarias: ¡cero mocks, cero red y resultados 100% predecibles!
  *
- * 📌 ¿QUÉ HACE ESTE ARCHIVO Y POR QUÉ EXISTE?
+ * ¿QUÉ HACE ESTE ARCHIVO Y POR QUÉ EXISTE?
  * Dentro de BiblioVR / Museo Virtual Wixárika, cada pabellón o estación cultural
  * (deidades, gastronomía, fiestas, etc.) muestra libros recomendados para que
  * el visitante siga aprendiendo en la biblioteca física.
@@ -25,7 +25,7 @@
  *      minimalista ideal para leerse cómodamente en Realidad Virtual: solo
  *      título, autor y código de clasificación.
  *
- * 🧠 CONCEPTOS CLAVE QUE VAS A APRENDER AQUÍ:
+ * CONCEPTOS CLAVE QUE VAS A APRENDER AQUÍ:
  * - Datos de prueba reutilizables (*fixture* `sampleBooks`): un pequeño catálogo
  *   controlado dentro del `describe` para probar filtros y búsquedas sin tocar
  *   ninguna base de datos real.
@@ -33,7 +33,7 @@
  * - Pruebas de casos límite (edge cases): qué pasa con `null`, `{}` vacío,
  *   stock `0`, stock `1` (singular) vs stock `4` (plural), o búsquedas sin resultados.
  *
- * 🔗 ¿CÓMO SE CONECTA CON EL RESTO DEL PROYECTO?
+ * ¿CÓMO SE CONECTA CON EL RESTO DEL PROYECTO?
  * - Valida directamente las 5 funciones exportadas por `src/services/recommendationsService.js`.
  * - Respalda el comportamiento de los paneles de recomendación bibliográfica en
  *   la interfaz web y en la escena 3D del museo (Sprint 3).

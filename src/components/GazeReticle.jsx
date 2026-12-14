@@ -1,5 +1,5 @@
 /* ============================================================================
- * 🎬 EPISODIO: Retícula Central 3D, Gaze Fuse y Gatillo Físico (VR y 2D)
+ * EPISODIO: Retícula Central 3D, Gaze Fuse y Gatillo Físico (VR y 2D)
  * Archivo: src/components/GazeReticle.jsx
  * Proyecto: Museo Virtual Wixárika (BiblioVR)
  * ============================================================================

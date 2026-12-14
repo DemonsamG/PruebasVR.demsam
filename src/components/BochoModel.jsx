@@ -1,6 +1,6 @@
 /**
  * ============================================================================
- * 🎬 EPISODIO TUTORIAL: Cargando un Modelo 3D Animado con Draco en React Three Fiber
+ * EPISODIO TUTORIAL: Cargando un Modelo 3D Animado con Draco en React Three Fiber
  * Archivo: src/components/BochoModel.jsx
  * Proyecto: Museo Virtual Wixárika (BiblioVR)
  * ============================================================================

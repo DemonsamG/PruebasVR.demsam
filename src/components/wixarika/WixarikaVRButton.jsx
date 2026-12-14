@@ -1,5 +1,5 @@
 /* ============================================================================
- * 🎬 EPISODIO TUTORIAL: WixarikaVRButton.jsx — Botones Interactivos 3D para VR
+ * EPISODIO TUTORIAL: WixarikaVRButton.jsx — Botones Interactivos 3D para VR
  * ============================================================================
  *
  * ¡Bienvenidos a uno de los bloques de construcción más importantes de BiblioVR!

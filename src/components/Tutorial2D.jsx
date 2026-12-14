@@ -1,12 +1,12 @@
 /**
  * ============================================================================
- * 🎬 EPISODIO: Tutorial Interactivo de la Experiencia 2D (Tutorial2D.jsx)
+ * EPISODIO: Tutorial Interactivo de la Experiencia 2D (Tutorial2D.jsx)
  * ============================================================================
  *
  * ¡Hola! Bienvenido a este episodio dedicado al **Tutorial inicial de la
  * Experiencia 2D** en **BiblioVR (Museo Virtual Wixárika)**.
  *
- * 📌 ¿Qué hace este archivo y por qué existe?
+ * ¿Qué hace este archivo y por qué existe?
  * Muchos visitantes de la biblioteca (niños, estudiantes y adultos mayores)
  * entran por primera vez a un recorrido 3D en computadora o tableta y no saben
  * si deben arrastrar, hacer clic o usar teclas.
@@ -20,7 +20,7 @@
  * - Incluye un botón grande y claro **"Comenzar"** que simplemente cierra el
  *   tutorial (sin secuestrar todavía el cursor del mouse).
  *
- * 🧠 Conceptos clave que aprendes aquí:
+ * Conceptos clave que aprendes aquí:
  * - **Detección de dispositivo (`(pointer: fine)`)**: adaptar textos y videos
  *   entre escritorio (mouse) y celular/tableta (táctil).
  * - **Hook `useRef` en React**: obtener acceso directo a elementos reales del
@@ -34,7 +34,7 @@
  * - **Accesibilidad en modales (ARIA)**: `role="dialog"`, `aria-modal="true"`,
  *   `aria-labelledby` y manejo de foco inicial.
  *
- * 🔗 ¿Cómo se conecta con el resto del proyecto?
+ * ¿Cómo se conecta con el resto del proyecto?
  * - Se renderiza desde `src/App.jsx` al iniciar la Experiencia 2D:
  *   `<Tutorial2D onClose={() => setTutorialOpen(false)} />`.
  * - Consume los videos MP4 y sus imágenes miniatura (`poster`) alojados en

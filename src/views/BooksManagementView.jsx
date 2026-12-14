@@ -1,12 +1,12 @@
 /*
  * ============================================================================
- * 🎬 EPISODIO TUTORIAL: Panel de Inventario de Libros (BooksManagementView.jsx)
+ * EPISODIO TUTORIAL: Panel de Inventario de Libros (BooksManagementView.jsx)
  * ============================================================================
  *
  * ¡Hola y bienvenido a este episodio del recorrido por el código de BiblioVR /
  * Museo Virtual Wixárika!
  *
- * 📌 ¿QUÉ HACE ESTE ARCHIVO Y POR QUÉ EXISTE?
+ * ¿QUÉ HACE ESTE ARCHIVO Y POR QUÉ EXISTE?
  * Esta vista es el panel administrativo donde el personal de la biblioteca
  * gestiona el catálogo de libros físicos de las Culturas Vivas de Nayarit
  * (Wixárika, Náayeri, O'dam y Mexicanero). Desde aquí se pueden:
@@ -17,7 +17,7 @@
  *   4. Crear, editar y eliminar libros, incluyendo autocompletado automático por ISBN
  *      y subida de fotos de portada a Supabase Storage.
  *
- * 🧠 ¿QUÉ CONCEPTOS CLAVE APRENDERÁS AQUÍ?
+ * ¿QUÉ CONCEPTOS CLAVE APRENDERÁS AQUÍ?
  *   - React básico e intermedio: hooks `useState` y `useEffect`, formularios controlados,
  *     renderizado condicional (`&&` y ternarios `? :`), listas dinámicas con `.map()` y `key`.
  *   - JavaScript asíncrono: `async/await`, `Promise.all` para peticiones en paralelo y
@@ -28,7 +28,7 @@
  *     modales accesibles (`role="alert"`, `role="status"`, `aria-invalid`, `sr-only`) y
  *     estilos modernos con Tailwind CSS.
  *
- * 🔗 ¿CÓMO SE CONECTA CON EL RESTO DEL PROYECTO?
+ * ¿CÓMO SE CONECTA CON EL RESTO DEL PROYECTO?
  *   - `src/services/inventoryService.js`: lee, crea, actualiza, borra y sincroniza libros.
  *   - `src/services/culturalService.js`: provee la lista de Culturas Vivas para clasificar.
  *   - `src/utils/isbn.js`: valida/normaliza ISBN y consulta catálogos públicos (Open Library).

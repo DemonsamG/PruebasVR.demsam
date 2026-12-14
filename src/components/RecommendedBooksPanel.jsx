@@ -1,12 +1,12 @@
 /**
  * ============================================================================
- * 🎥 EPISODIO TUTORIAL: Panel Lateral de Libros Recomendados (RecommendedBooksPanel.jsx)
+ * EPISODIO TUTORIAL: Panel Lateral de Libros Recomendados (RecommendedBooksPanel.jsx)
  * ============================================================================
  *
  * ¡Hola y bienvenidos a un nuevo episodio de cómo está construido BiblioVR /
  * Museo Virtual Wixárika!
  *
- * 📌 ¿QUÉ HACE ESTE ARCHIVO Y POR QUÉ EXISTE?
+ * ¿QUÉ HACE ESTE ARCHIVO Y POR QUÉ EXISTE?
  * ----------------------------------------------------------------------------
  * Cuando un visitante (como un estudiante o un adulto mayor) recorre el museo
  * 3D de la Biblioteca Pública Solón Argüello, este archivo dibuja un panel
@@ -25,7 +25,7 @@
  *   5. "Apartar" los libros que le gusten para pedirlos en físico al salir en el
  *      mostrador de la biblioteca, y abrir su Ficha de Salida.
  *
- * 🧠 CONCEPTOS CLAVE QUE VAS A APRENDER EN ESTE ARCHIVO:
+ * CONCEPTOS CLAVE QUE VAS A APRENDER EN ESTE ARCHIVO:
  * ----------------------------------------------------------------------------
  * 1. React básico e intermedio:
  *    - Componentes funcionales y desestructuración de `props` con valores por
@@ -49,7 +49,7 @@
  *      (`Array.isArray`), bandera `isMounted` contra race conditions, y datos de
  *      respaldo (*fallback*) si la base de datos aún no responde.
  *
- * 🔗 ¿CÓMO SE CONECTA CON EL RESTO DEL PROYECTO?
+ * ¿CÓMO SE CONECTA CON EL RESTO DEL PROYECTO?
  * ----------------------------------------------------------------------------
  * - Es renderizado (montado) por:
  *   • `src/App.jsx` -> le pasa si el panel está abierto (`isOpen`), la estación

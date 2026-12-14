@@ -1,30 +1,30 @@
 /*
  * ============================================================================
- * 🎬 EPISODIO: Gestión de cuentas y roles con Supabase — src/services/accountService.js
+ * EPISODIO: Gestión de cuentas y roles con Supabase — src/services/accountService.js
  * ============================================================================
  *
  * ¡Hola! En este episodio vas a ver uno de esos trucos de arquitectura reales que
  * te salvan horas de dolores de cabeza cuando trabajas con autenticación en Supabase.
  *
- * 📌 ¿QUÉ HACE ESTE ARCHIVO Y POR QUÉ EXISTE?
+ * ¿QUÉ HACE ESTE ARCHIVO Y POR QUÉ EXISTE?
  * En BiblioVR / Museo Virtual Wixárika NO existe un registro público libre para que
  * cualquiera se vuelva administrador de la biblioteca. Únicamente una persona que ya
  * tiene rol de `admin` puede entrar a la pestaña "Cuentas" del panel administrativo
  * y dar de alta nuevas cuentas para otros administradores o bibliotecarios.
  *
- * ⚠️ ¿Cuál es el problema sutil al usar `supabase.auth.signUp()`?
+ * ¿Cuál es el problema sutil al usar `supabase.auth.signUp()`?
  * Por defecto, el cliente principal de Supabase guarda la sesión del último usuario
  * que se registra o inicia sesión. Si usáramos ese cliente principal para crear una
  * cuenta nueva, Supabase podría reemplazar la sesión activa del administrador por la
  * del usuario recién creado... ¡sacando al administrador de su propio panel!
  *
- * 💡 La solución elegante de este archivo:
+ * La solución elegante de este archivo:
  * Creamos un SEGUNDO cliente aislado de Supabase (`signupClient`) con `persistSession: false`
  * exclusivamente para registrar la cuenta nueva (`signUp`), mientras seguimos usando el
  * cliente principal `supabase` (con la sesión intacta del administrador) para asignarle
  * su rol real en la tabla `public.profiles`.
  *
- * 🧠 CONCEPTOS CLAVE QUE APRENDERÁS AQUÍ:
+ * CONCEPTOS CLAVE QUE APRENDERÁS AQUÍ:
  * - Múltiples instancias de `@supabase/supabase-js` (`createClient`) y aislamiento de sesión.
  * - Patrón "Lazy Singleton" (`getSignupClient()`): crear un recurso pesado solo la
  *   primera vez que realmente se necesita, y reutilizarlo después.
@@ -35,7 +35,7 @@
  * - Encadenamiento opcional (`?.`) y cadenas de respaldo (`||`) para convivir sin romper
  *   entre columnas en inglés (`role`, `full_name`) y alias históricos en español (`rol`, `nombre_completo`).
  *
- * 🔗 ¿CÓMO SE CONECTA CON EL RESTO DE BIBLIOVR?
+ * ¿CÓMO SE CONECTA CON EL RESTO DE BIBLIOVR?
  * - Importa `supabase` y credenciales desde `../lib/supabaseClient`.
  * - Lo utiliza el panel administrativo (pestaña "Cuentas" y encabezados de sesión) para
  *   comprobar permisos (`canCreateAccounts`), dar de alta cuentas (`createAccount`) y

@@ -1,6 +1,6 @@
 /*
  * ============================================================================
- * 🎬 EPISODIO: src/views/LoginView.jsx — LA PUERTA DE ACCESO ADMINISTRATIVO
+ * EPISODIO: src/views/LoginView.jsx — LA PUERTA DE ACCESO ADMINISTRATIVO
  * ============================================================================
  * ¡Hola y bienvenido a este episodio sobre autenticación en React y Supabase!
  *

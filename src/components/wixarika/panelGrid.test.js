@@ -1,6 +1,6 @@
 /**
  * ============================================================================
- * 🎬 EPISODIO TUTORIAL: Probando nuestro motor de "CSS Grid" 3D con Vitest
+ * EPISODIO TUTORIAL: Probando nuestro motor de "CSS Grid" 3D con Vitest
  * Archivo: src/components/wixarika/panelGrid.test.js
  * Proyecto: Museo Virtual Wixárika (BiblioVR)
  * ============================================================================

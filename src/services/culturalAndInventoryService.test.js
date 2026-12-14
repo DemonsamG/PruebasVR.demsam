@@ -1,6 +1,6 @@
 /**
  * ============================================================================
- * 🎬 EPISODIO TUTORIAL: Pruebas del Inventario CRUD de Culturas Vivas
+ * EPISODIO TUTORIAL: Pruebas del Inventario CRUD de Culturas Vivas
  * Archivo: src/services/culturalAndInventoryService.test.js
  * Proyecto: Museo Virtual Wixárika (BiblioVR)
  * ============================================================================
@@ -9,7 +9,7 @@
  * (Crear, Leer, Actualizar y Eliminar) del inventario de libros de la
  * Biblioteca Pública Profesor Solón Argüello dentro de BiblioVR.
  *
- * 📌 ¿QUÉ HACE ESTE ARCHIVO Y POR QUÉ EXISTE?
+ * ¿QUÉ HACE ESTE ARCHIVO Y POR QUÉ EXISTE?
  * El inventario de BiblioVR está dedicado exclusivamente a libros sobre las
  * Culturas Vivas de Nayarit (`Wixárika`, `Náayeri`, `O'dam`, `Meshikan / Mexicanero`).
  * Cuando no hay conexión a Supabase (como en pruebas unitarias o modo offline),
@@ -27,7 +27,7 @@
  *   6. Conmutador de recomendación (`toggleRecommendation`): activa y desactiva
  *      si un libro se destaca dentro de la sala VR.
  *
- * 🧠 CONCEPTOS CLAVE QUE VAS A APRENDER AQUÍ:
+ * CONCEPTOS CLAVE QUE VAS A APRENDER AQUÍ:
  * - Bloques `describe` anidados: organizar una suite general y sub-suites por módulo.
  * - Limpieza de `window.localStorage.clear()` en `beforeEach`: fundamental para
  *   que los libros guardados en una prueba no "sobrevivan" y rompan la siguiente.
@@ -37,7 +37,7 @@
  * - Métodos funcionales de arreglos en aserciones: `.forEach(...)` para validar
  *   cada elemento y `.some(...)` para comprobar presencia o ausencia por `id` o `titulo`.
  *
- * 🔗 ¿CÓMO SE CONECTA CON EL RESTO DEL PROYECTO?
+ * ¿CÓMO SE CONECTA CON EL RESTO DEL PROYECTO?
  * - Prueba las operaciones CRUD exportadas por `src/services/inventoryService.js`.
  * - Respalda el panel administrativo de bibliotecarios (`src/views/BooksManagementView.jsx`),
  *   las estadísticas (`DashboardView.jsx`) y los libros mostrados en la sala 3D

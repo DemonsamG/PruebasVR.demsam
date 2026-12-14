@@ -1,6 +1,6 @@
 /**
  * ============================================================================
- * 🎬 EPISODIO TUTORIAL: Probando Pantalla de Inicio, Roles de Cuentas y Mapeo a Supabase
+ * EPISODIO TUTORIAL: Probando Pantalla de Inicio, Roles de Cuentas y Mapeo a Supabase
  * Archivo: src/views/adminCuentasYLibros.test.jsx
  * Proyecto: Museo Virtual Wixárika (BiblioVR)
  * ============================================================================

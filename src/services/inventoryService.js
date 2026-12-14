@@ -1,12 +1,12 @@
 /**
  * ============================================================================
- * 🎥 EPISODIO TUTORIAL: Servicio de Inventario Bibliográfico (inventoryService.js)
+ * EPISODIO TUTORIAL: Servicio de Inventario Bibliográfico (inventoryService.js)
  * ============================================================================
  *
  * ¡Hola y bienvenidos a un nuevo episodio de cómo está construido BiblioVR /
  * Museo Virtual Wixárika!
  *
- * 📌 ¿QUÉ HACE ESTE ARCHIVO Y POR QUÉ EXISTE?
+ * ¿QUÉ HACE ESTE ARCHIVO Y POR QUÉ EXISTE?
  * ----------------------------------------------------------------------------
  * Este archivo es el "cerebro del inventario de libros" de la Biblioteca Pública
  * Solón Argüello dentro de BiblioVR. Administra EXCLUSIVAMENTE los libros
@@ -21,7 +21,7 @@
  *   Usa un respaldo automático en `localStorage` del navegador y un catálogo
  *   base incluido en el código para que el museo nunca aparezca vacío.
  *
- * 🧠 CONCEPTOS CLAVE QUE VAS A APRENDER EN ESTE ARCHIVO:
+ * CONCEPTOS CLAVE QUE VAS A APRENDER EN ESTE ARCHIVO:
  * ----------------------------------------------------------------------------
  * 1. JavaScript moderno (ES6+): `import`/`export`, funciones flecha (`=>`),
  *    operador spread (`...`), encadenamiento opcional (`?.`), operador nullish
@@ -37,7 +37,7 @@
  * 5. Persistencia local (`localStorage`) y patrón Observador / Suscripción
  *    (`subscribeInventory`) para avisar en tiempo real a los componentes React.
  *
- * 🔗 ¿CÓMO SE CONECTA CON EL RESTO DEL PROYECTO?
+ * ¿CÓMO SE CONECTA CON EL RESTO DEL PROYECTO?
  * ----------------------------------------------------------------------------
  * - Depende de:
  *   • `src/lib/supabaseClient.js` -> nos da el cliente `supabase` y la bandera

@@ -1,6 +1,6 @@
 /*
  * ============================================================================
- * 🎬 EPISODIO: Estructura del Panel Administrativo — src/components/AdminLayout.jsx
+ * EPISODIO: Estructura del Panel Administrativo — src/components/AdminLayout.jsx
  * ============================================================================
  *
  * ¡Bienvenidos a este episodio! Cuando construyes una aplicación con varias
@@ -9,7 +9,7 @@
  * En React, la solución profesional es crear un componente de tipo "Layout"
  * (plantilla contenedora): ¡eso es exactamente `AdminLayout.jsx`!
  *
- * 📌 ¿QUÉ HACE ESTE ARCHIVO Y POR QUÉ EXISTE EN BIBLIOVR?
+ * ¿QUÉ HACE ESTE ARCHIVO Y POR QUÉ EXISTE EN BIBLIOVR?
  * `AdminLayout` envuelve todas las vistas del portal administrativo de BiblioVR
  * (`/admin`) y les da una carcasa visual uniforme y responsiva:
  * - Un menú lateral izquierdo (sidebar) azul marino (`#0B1A30`) con el logotipo,
@@ -22,7 +22,7 @@
  * - Un área principal (`<main>`) con scroll independiente donde se pinta `children`
  *   (la vista activa en ese momento).
  *
- * 🧠 CONCEPTOS CLAVE QUE VAS A APRENDER AQUÍ:
+ * CONCEPTOS CLAVE QUE VAS A APRENDER AQUÍ:
  * 1. Patrón "Layout Component" usando la prop especial `children` de React.
  * 2. Diseño responsivo móvil-primero (Mobile-First) con Tailwind CSS (`md:static`,
  *    `md:translate-x-0`, `md:hidden`, `sm:inline`) y transiciones suaves con
@@ -34,7 +34,7 @@
  *    (`.split(' ').map(...).slice(0, 2).join('').toUpperCase()`).
  * 6. Invocación segura de callbacks opcionales con `onLaunchExperience?.(mode)`.
  *
- * 🔗 ¿CÓMO SE CONECTA CON EL RESTO DEL PROYECTO?
+ * ¿CÓMO SE CONECTA CON EL RESTO DEL PROYECTO?
  * - Lo utiliza `src/App.jsx` para envolver `<DashboardView>`, `<BooksManagementView>`
  *   y `<AccountsView>` según `activeTab`.
  * - Usa `<BiblioLogo>` (`./BiblioLogo.jsx`), `<UserProfileModal>` (`./UserProfileModal.jsx`)
@@ -134,7 +134,7 @@ export function AdminLayout({ activeTab, onSelectTab, children, onSignOut, onLau
       icon: BookOpen
     },
     // Solo el administrador ve la creación de cuentas.
-    // 💡 TRUCO DE JS: `...(condición ? [item] : [])` expande el elemento dentro del arreglo
+    // TRUCO DE JS: `...(condición ? [item] : [])` expande el elemento dentro del arreglo
     // únicamente si `canCreateAccounts(role)` es verdadero; si es falso, expande un arreglo vacío (no agrega nada).
     ...(canCreateAccounts(role) ? [{ id: 'accounts', label: 'Cuentas', icon: UserPlus }] : [])
   ];
@@ -268,7 +268,7 @@ export function AdminLayout({ activeTab, onSelectTab, children, onSignOut, onLau
       {/* ======================================================== */}
       {/* CONTENIDO PRINCIPAL Y BARRA SUPERIOR                     */}
       {/* ======================================================== */}
-      {/* 💡 TIP DE CSS FLEXBOX: `min-w-0` es clave en contenedores `flex-1` para que
+      {/* TIP DE CSS FLEXBOX: `min-w-0` es clave en contenedores `flex-1` para que
           tablas o textos anchos dentro de `children` puedan encogerse o hacer scroll
           sin empujar la pantalla hacia los lados. */}
       <div className="flex-1 flex flex-col h-full min-w-0 overflow-hidden">

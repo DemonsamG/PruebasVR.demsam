@@ -1,12 +1,12 @@
 /*
  * ============================================================================
- * 🎬 EPISODIO TUTORIAL: MuseumScene.jsx — El Escenario 3D Principal de BiblioVR
+ * EPISODIO TUTORIAL: MuseumScene.jsx — El Escenario 3D Principal de BiblioVR
  * ============================================================================
  *
  * ¡Hola y bienvenidos a este recorrido línea por línea por el corazón 3D del
  * Museo Virtual Wixárika (BiblioVR)!
  *
- * 📌 ¿QUÉ HACE ESTE ARCHIVO Y POR QUÉ EXISTE?
+ * ¿QUÉ HACE ESTE ARCHIVO Y POR QUÉ EXISTE?
  * Imagina que el museo es una obra de teatro en 3D: este archivo es el
  * "director de escena" que monta el escenario entero dentro del navegador.
  * Aquí creamos el lienzo WebGL (<Canvas>), colocamos la cámara en el centro
@@ -19,7 +19,7 @@
  *      + pantalla dividida estereoscópica).
  *   3. Experiencia VR nativa con WebXR (visores compatibles y navegadores XR).
  *
- * 🧠 CONCEPTOS CLAVE QUE VAS A APRENDER EN ESTE ARCHIVO:
+ * CONCEPTOS CLAVE QUE VAS A APRENDER EN ESTE ARCHIVO:
  *   - React: useState (estado reactivo), useRef (referencias mutables sin
  *     re-renderizar), useEffect (efectos secundarios), useCallback (funciones
  *     memorizadas), Suspense (carga asíncrona de recursos 3D) y Context API.
@@ -32,7 +32,7 @@
  *   - WebXR y VR móvil: cómo convivir entre WebXR nativo, giroscopio móvil y
  *     controles de escritorio sin que se peleen entre sí.
  *
- * 🔗 ¿CÓMO SE CONECTA CON EL RESTO DEL PROYECTO?
+ * ¿CÓMO SE CONECTA CON EL RESTO DEL PROYECTO?
  *   - Lo renderiza App.jsx, pasándole si estamos en modo VR (vrMode), banderas
  *     del menú/tutorial y referencias para disparar WebXR o recentrar la vista.
  *   - Carga el edificio 3D y sus obras desde MuseumModel.jsx y los botones de

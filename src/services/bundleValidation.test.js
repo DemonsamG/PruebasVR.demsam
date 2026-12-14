@@ -1,6 +1,6 @@
 /**
  * ============================================================================
- * 🎬 EPISODIO TUTORIAL: Prueba de Rendimiento y Tamaño del Bundle (QA)
+ * EPISODIO TUTORIAL: Prueba de Rendimiento y Tamaño del Bundle (QA)
  * Archivo: src/services/bundleValidation.test.js
  * Proyecto: Museo Virtual Wixárika (BiblioVR)
  * ============================================================================
@@ -8,7 +8,7 @@
  * ¡Hola! En este episodio vas a conocer un tipo de prueba muy útil en proyectos
  * profesionales llamada "Quality Gate" (compuerta de calidad de rendimiento).
  *
- * 📌 ¿QUÉ HACE ESTE ARCHIVO Y POR QUÉ EXISTE?
+ * ¿QUÉ HACE ESTE ARCHIVO Y POR QUÉ EXISTE?
  * Cuando empaquetamos nuestra aplicación de React + Three.js para producción
  * (`npm run build`), Vite genera archivos JavaScript optimizados dentro de la
  * carpeta `dist/assets/`.
@@ -22,7 +22,7 @@
  *      los servidores web modernos envían el código por internet), pese MENOS
  *      de 500 KB.
  *
- * 🧠 CONCEPTOS CLAVE QUE VAS A APRENDER AQUÍ:
+ * CONCEPTOS CLAVE QUE VAS A APRENDER AQUÍ:
  * - Módulos nativos de Node.js:
  *     * `fs` (File System): para consultar si existe una carpeta y leer archivos
  *       del disco duro.
@@ -36,7 +36,7 @@
  *   como métrica real de descarga web.
  * - Vitest (`describe`, `it`, `expect`, `.toBe`, `.toBeGreaterThan`, `.toBeLessThan`).
  *
- * 🔗 ¿CÓMO SE CONECTA CON EL RESTO DEL PROYECTO?
+ * ¿CÓMO SE CONECTA CON EL RESTO DEL PROYECTO?
  * - Valida la salida generada por `npm run build` (configurado en `vite.config.js`,
  *   donde se define la división de chunks para React, Three.js, etc.).
  * - Se ejecuta junto con toda la suite de pruebas cuando corres `npm test`.

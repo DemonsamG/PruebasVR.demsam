@@ -1,6 +1,6 @@
 /**
  * ============================================================================
- * 🎬 EPISODIO TUTORIAL: Probando Resaltado 3D, Gaze Fuse en 2D y Créditos del Equipo
+ * EPISODIO TUTORIAL: Probando Resaltado 3D, Gaze Fuse en 2D y Créditos del Equipo
  * Archivo: src/components/HoverOutline.test.js
  * Proyecto: Museo Virtual Wixárika (BiblioVR)
  * ============================================================================

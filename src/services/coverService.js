@@ -1,6 +1,6 @@
 /*
  * ============================================================================
- * 🎬 EPISODIO: Optimización y subida de portadas — src/services/coverService.js
+ * EPISODIO: Optimización y subida de portadas — src/services/coverService.js
  * ============================================================================
  *
  * ¡Hola! En este episodio vas a ver un flujo súper práctico de desarrollo web
@@ -8,7 +8,7 @@
  * portadas de libros a la nube (Supabase Storage) para que se vean fluidas en
  * una escena 3D.
  *
- * 📌 ¿QUÉ HACE ESTE ARCHIVO Y POR QUÉ EXISTE?
+ * ¿QUÉ HACE ESTE ARCHIVO Y POR QUÉ EXISTE?
  * En BiblioVR / Museo Virtual Wixárika, los bibliotecarios y administradores
  * pueden subir fotos de las portadas de los libros del catálogo.
  * ¿El problema? Una foto tomada con celular puede pesar 5 MB o más y medir
@@ -22,7 +22,7 @@
  *      directamente en el navegador usando `<canvas>` antes de enviarla por red.
  *   4. La sube al bucket público `"portadas"` de Supabase Storage y devuelve su URL pública.
  *
- * 🧠 CONCEPTOS CLAVE QUE APRENDERÁS AQUÍ:
+ * CONCEPTOS CLAVE QUE APRENDERÁS AQUÍ:
  * - Supabase Storage: almacenamiento de archivos (imágenes, PDFs, etc.) en la nube.
  * - API `createImageBitmap` + `<canvas>` 2D: cómo procesar y comprimir imágenes en el
  *   propio navegador del usuario sin necesidad de un servidor intermedio.
@@ -32,7 +32,7 @@
  * - Expresiones regulares (`/.../i`) para traducir errores técnicos a mensajes claros
  *   en español para el personal de la biblioteca.
  *
- * 🔗 ¿CÓMO SE CONECTA CON EL RESTO DE BIBLIOVR?
+ * ¿CÓMO SE CONECTA CON EL RESTO DE BIBLIOVR?
  * - Importa el cliente configurado de `../lib/supabaseClient`.
  * - Se usa en el panel administrativo al crear o editar libros del inventario.
  * - La URL resultante se guarda en `portada_url` en la tabla `libros` y luego

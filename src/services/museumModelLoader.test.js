@@ -1,6 +1,6 @@
 /**
  * ============================================================================
- * 🎬 EPISODIO TUTORIAL: Pruebas de Descarga por Streaming del Modelo 3D (.glb)
+ * EPISODIO TUTORIAL: Pruebas de Descarga por Streaming del Modelo 3D (.glb)
  * Archivo: src/services/museumModelLoader.test.js
  * Proyecto: Museo Virtual Wixárika (BiblioVR)
  * ============================================================================
@@ -10,7 +10,7 @@
  * (`ReadableStream`) y la creación de URLs `blob:` sin descargar ni un solo
  * byte real de internet.
  *
- * 📌 ¿QUÉ HACE ESTE ARCHIVO Y POR QUÉ EXISTE?
+ * ¿QUÉ HACE ESTE ARCHIVO Y POR QUÉ EXISTE?
  * El modelo 3D del Museo Virtual Wixárika (`museo_wixarika_v16.glb`) pesa
  * varios megabytes. Para mostrar una barra de carga real y no descargarlo dos
  * veces si varios componentes lo piden al mismo tiempo, `museumModelLoader.js`
@@ -24,7 +24,7 @@
  *      el cargador no deja al usuario bloqueado, sino que entrega la URL original
  *      (`MUSEUM_MODEL_URL`) para que Three.js intente cargarlo directamente.
  *
- * 🧠 CONCEPTOS CLAVE QUE VAS A APRENDER AQUÍ:
+ * CONCEPTOS CLAVE QUE VAS A APRENDER AQUÍ:
  * - Simulación de `ReadableStream` (`getReader().read()`): cómo entregar bloques
  *   binarios (`Uint8Array`) uno tras otro hasta devolver `{ done: true }`.
  * - Mocking de APIs globales (`globalThis.fetch` y `URL.createObjectURL`) y su
@@ -35,7 +35,7 @@
  *   se resuelve una Promesa.
  * - Función de reseteo exclusivo para tests (`__resetMuseumModelLoader()`).
  *
- * 🔗 ¿CÓMO SE CONECTA CON EL RESTO DEL PROYECTO?
+ * ¿CÓMO SE CONECTA CON EL RESTO DEL PROYECTO?
  * - Prueba directamente `src/services/museumModelLoader.js`.
  * - Asegura la fiabilidad de la pantalla de carga inicial (`useMuseumModelProgress`)
  *   y del modelo 3D cargado con `<Suspense>` y `useGLTF` en la escena del museo.

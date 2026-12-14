@@ -1,6 +1,6 @@
 /**
  * ============================================================================
- * 🎬 EPISODIO TUTORIAL: Resaltado 3D Inteligente al Apuntar Obras del Museo
+ * EPISODIO TUTORIAL: Resaltado 3D Inteligente al Apuntar Obras del Museo
  * Archivo: src/components/HoverOutline.jsx
  * Proyecto: Museo Virtual Wixárika (BiblioVR)
  * ============================================================================

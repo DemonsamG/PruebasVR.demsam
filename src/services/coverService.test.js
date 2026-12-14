@@ -1,6 +1,6 @@
 /**
  * ============================================================================
- * 🎬 EPISODIO TUTORIAL: Pruebas de Validación y Subida de Portadas de Libros
+ * EPISODIO TUTORIAL: Pruebas de Validación y Subida de Portadas de Libros
  * Archivo: src/services/coverService.test.js
  * Proyecto: Museo Virtual Wixárika (BiblioVR)
  * ============================================================================
@@ -8,7 +8,7 @@
  * ¡Hola! Bienvenido a este episodio donde probamos las reglas de seguridad y
  * validación para las portadas de los libros de BiblioVR.
  *
- * 📌 ¿QUÉ HACE ESTE ARCHIVO Y POR QUÉ EXISTE?
+ * ¿QUÉ HACE ESTE ARCHIVO Y POR QUÉ EXISTE?
  * En el panel administrativo del Museo Virtual Wixárika, el personal de la
  * biblioteca puede subir fotos de portadas o pegar enlaces web a portadas de
  * libros. Si alguien intenta subir un PDF por error, una foto gigante de 11 MB
@@ -23,7 +23,7 @@
  *   4. Al quitar una portada (cadena vacía `''`), `toDatabaseRow` la transforme
  *      en `null` para guardarla correctamente en PostgreSQL (Supabase).
  *
- * 🧠 CONCEPTOS CLAVE QUE VAS A APRENDER AQUÍ:
+ * CONCEPTOS CLAVE QUE VAS A APRENDER AQUÍ:
  * - Pruebas de funciones de validación: comprobar tanto los casos válidos
  *   ("camino feliz") como los casos inválidos ("casos borde" o errores esperados).
  * - Objetos falsos ligeros (plain objects): en lugar de crear un `File` real del
@@ -34,7 +34,7 @@
  * - `.toBeNull()` vs `.toBe('')`: la diferencia entre "sin valor en SQL (`null`)"
  *   y "cadena vacía (`''`)".
  *
- * 🔗 ¿CÓMO SE CONECTA CON EL RESTO DEL PROYECTO?
+ * ¿CÓMO SE CONECTA CON EL RESTO DEL PROYECTO?
  * - Prueba las funciones `validateCoverFile`, `isValidCoverUrl` y `uploadCover`
  *   de `src/services/coverService.js`.
  * - También verifica `toDatabaseRow` de `src/services/inventoryService.js` para

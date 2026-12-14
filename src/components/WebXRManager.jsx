@@ -1,6 +1,6 @@
 /**
  * ============================================================================
- * 🎬 EPISODIO TUTORIAL: Conectando Three.js con Realidad Virtual Nativa (WebXR)
+ * EPISODIO TUTORIAL: Conectando Three.js con Realidad Virtual Nativa (WebXR)
  * Archivo: src/components/WebXRManager.jsx
  * Proyecto: Museo Virtual Wixárika (BiblioVR)
  * ============================================================================

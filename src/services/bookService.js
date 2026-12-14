@@ -1,13 +1,13 @@
 /*
  * ============================================================================
- * 🎬 EPISODIO: Catálogo de libros desde Supabase + modo offline — src/services/bookService.js
+ * EPISODIO: Catálogo de libros desde Supabase + modo offline — src/services/bookService.js
  * ============================================================================
  *
  * ¡Hola! En este episodio vamos a construir el puente que conecta la base de datos
  * real de la biblioteca (Supabase) con los paneles de libros flotantes que el
  * visitante ve dentro del Museo Virtual Wixárika (BiblioVR) en 3D y Realidad Virtual.
  *
- * 📌 ¿QUÉ HACE ESTE ARCHIVO Y POR QUÉ EXISTE?
+ * ¿QUÉ HACE ESTE ARCHIVO Y POR QUÉ EXISTE?
  * El catálogo de libros del museo vive en la tabla `public.libros` de Supabase,
  * relacionada con `culturas` y `secciones`. Sin embargo:
  *   1. El formato de columnas de SQL (`titulo`, `autor`, `anio_publicacion`, `stock`)
@@ -19,7 +19,7 @@
  *   3. Además, este archivo re-exporta las operaciones CRUD del inventario
  *      (`inventoryService.js`) para ofrecer un punto de entrada unificado para libros.
  *
- * 🧠 CONCEPTOS CLAVE QUE APRENDERÁS AQUÍ:
+ * CONCEPTOS CLAVE QUE APRENDERÁS AQUÍ:
  * - Variables de entorno en Vite (`import.meta.env.VITE_...`) con valores de respaldo.
  * - Patrón "Mapper / Adapter" (`mapSupabaseBookToVR`): traducir datos crudos de
  *   base de datos al modelo exacto que necesita la interfaz 3D.
@@ -33,7 +33,7 @@
  * - Guardia de entorno de pruebas (Vitest / `NODE_ENV === 'test'`): impedir que los
  *   tests unitarios dependan de internet real.
  *
- * 🔗 ¿CÓMO SE CONECTA CON EL RESTO DE BIBLIOVR?
+ * ¿CÓMO SE CONECTA CON EL RESTO DE BIBLIOVR?
  * - Importa `isLegacySeed` y re-exporta el CRUD de inventario desde `./inventoryService.js`.
  * - Se re-exporta parcialmente desde `src/services/index.js`.
  * - `WixarikaVRBookPanel` y la escena 3D llaman a `fetchRecommendedBooks(signal)` al

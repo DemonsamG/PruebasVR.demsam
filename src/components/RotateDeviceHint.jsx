@@ -1,13 +1,13 @@
 /**
  * ============================================================================
- * 🎬 EPISODIO: Aviso para Girar el Celular en VR (RotateDeviceHint.jsx)
+ * EPISODIO: Aviso para Girar el Celular en VR (RotateDeviceHint.jsx)
  * ============================================================================
  *
  * ¡Hola! En este episodio te explico cómo resolvemos un problema súper común
  * cuando creamos experiencias de Realidad Virtual en navegadores móviles para
  * **BiblioVR (Museo Virtual Wixárika)**.
  *
- * 📌 ¿Qué hace este archivo y por qué existe?
+ * ¿Qué hace este archivo y por qué existe?
  * Para usar un celular dentro de un visor VR (tipo Cardboard con pantalla
  * dividida izquierda/derecha), el teléfono DEBE estar en posición horizontal
  * (landscape). En Android el navegador suele permitir bloquear la orientación
@@ -18,7 +18,7 @@
  * pide al visitante girar su teléfono antes de meterlo al visor. En cuanto lo
  * gira a horizontal, el aviso desaparece automáticamente.
  *
- * 🧠 Conceptos clave que aprendes aquí:
+ * Conceptos clave que aprendes aquí:
  * - **Media Queries desde JavaScript (`window.matchMedia`)**: cómo preguntar al
  *   navegador reglas de CSS como orientación vertical y puntero táctil
  *   (`(orientation: portrait) and (pointer: coarse)`).
@@ -31,7 +31,7 @@
  *   cuando existe, y caer a `addListener` en Safari < 14.
  * - **Accesibilidad (`role="alert"`)**: indicar que es una instrucción urgente.
  *
- * 🔗 ¿Cómo se conecta con el resto del proyecto?
+ * ¿Cómo se conecta con el resto del proyecto?
  * - Se monta en `src/App.jsx` únicamente cuando el usuario está en modo visor VR:
  *   `{vrMode && <RotateDeviceHint />}`.
  * - Usa `z-[10001]` para colocarse incluso por encima de la escena estereoscópica

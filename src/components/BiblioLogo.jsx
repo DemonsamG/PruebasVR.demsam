@@ -1,13 +1,13 @@
 /**
  * ============================================================================
- * 🎬 EPISODIO: El Logo Vectorial en SVG (BiblioLogo.jsx)
+ * EPISODIO: El Logo Vectorial en SVG (BiblioLogo.jsx)
  * ============================================================================
  *
  * ¡Hola! En este archivo corto pero súper útil vamos a ver cómo dibujar el
  * logotipo (isotipo) oficial de **BiblioVR** directamente con código **SVG**
  * dentro de un componente de React.
  *
- * 📌 ¿Qué hace este archivo y por qué existe?
+ * ¿Qué hace este archivo y por qué existe?
  * En lugar de cargar una imagen `.png` que podría verse borrosa al agrandarse
  * o tardar en descargarse, aquí dibujamos el emblema geométrico de rombos
  * concéntricos dorados y azul marino usando gráficos vectoriales (SVG).
@@ -15,7 +15,7 @@
  * (desde un pequeño ícono de 28px hasta un logo grande de 42px o más) y no
  * requiere peticiones HTTP extra.
  *
- * 🧠 Conceptos clave que aprendes aquí:
+ * Conceptos clave que aprendes aquí:
  * - **Componentes funcionales con props por defecto**:
  *   `{ size = 28, className = '' }` permite personalizar tamaño y clases CSS
  *   sin obligar al llamador a pasarlos siempre.
@@ -26,7 +26,7 @@
  *   su vértice superior.
  * - **Paleta institucional de BiblioVR**: dorado (`#E5A00D`) y azul marino (`#0B1A30`).
  *
- * 🔗 ¿Cómo se conecta con el resto del proyecto?
+ * ¿Cómo se conecta con el resto del proyecto?
  * Se importa en varias vistas administrativas y de acceso:
  * - `src/components/AdminLayout.jsx` (encabezado del panel de administración).
  * - `src/components/CounterCheckoutModal.jsx` (modal de préstamo en mostrador).

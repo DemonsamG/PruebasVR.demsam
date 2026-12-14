@@ -1,12 +1,12 @@
 /*
  * ============================================================================
- * 🎬 EPISODIO: Índice central de servicios (Barrel File) — src/services/index.js
+ * EPISODIO: Índice central de servicios (Barrel File) — src/services/index.js
  * ============================================================================
  *
  * ¡Hola! Bienvenido a este recorrido paso a paso por el código del
  * Museo Virtual Wixárika (BiblioVR).
  *
- * 📌 ¿QUÉ HACE ESTE ARCHIVO Y POR QUÉ EXISTE?
+ * ¿QUÉ HACE ESTE ARCHIVO Y POR QUÉ EXISTE?
  * Este archivo actúa como una "recepción" o "índice central" (en arquitectura
  * de JavaScript a esto se le conoce como patrón "Barrel File" o archivo barril).
  * En lugar de que los componentes de React tengan que recordar la ruta exacta
@@ -14,7 +14,7 @@
  * './services/webxrService.js', etc.), pueden importar todo desde una sola
  * puerta de entrada: `import { SoundFX, WebXRService } from './services'`.
  *
- * 🧠 CONCEPTOS CLAVE QUE APRENDERÁS AQUÍ:
+ * CONCEPTOS CLAVE QUE APRENDERÁS AQUÍ:
  * - Módulos ES (ECMAScript Modules / ESM): sintaxis moderna de JavaScript para
  *   dividir una aplicación grande en archivos pequeños y reutilizables.
  * - Re-exportación nombrada (`export { algo } from './archivo.js'`): toma
@@ -24,7 +24,7 @@
  *   de la interfaz visual ("components") hace el proyecto mucho más fácil de
  *   mantener y probar.
  *
- * 🔗 ¿CÓMO SE CONECTA CON EL RESTO DE BIBLIOVR?
+ * ¿CÓMO SE CONECTA CON EL RESTO DE BIBLIOVR?
  * Reúne y expone los servicios principales que usan la escena 3D del museo,
  * el reproductor de video cultural, el visor VR y el catálogo de libros:
  * - `audioService.js`: efectos de sonido del recorrido y la interfaz.

@@ -1,6 +1,6 @@
 /*
  * ============================================================================
- * 🎬 EPISODIO: Carga e Interactividad del Modelo 3D del Museo — src/components/MuseumModel.jsx
+ * EPISODIO: Carga e Interactividad del Modelo 3D del Museo — src/components/MuseumModel.jsx
  * ============================================================================
  *
  * ¡Hola! Bienvenido a uno de los archivos más importantes de todo BiblioVR
@@ -10,7 +10,7 @@
  * museo VIVO e INTERACTIVO tanto para computadora (ratón) como para visores
  * de Realidad Virtual (mirada / Gaze Fuse).
  *
- * 📌 ¿QUÉ HACE ESTE ARCHIVO Y POR QUÉ EXISTE?
+ * ¿QUÉ HACE ESTE ARCHIVO Y POR QUÉ EXISTE?
  * El edificio completo del museo fue generado de forma procedural en el archivo
  * `museo_wixarika_v16.glb` (mediante `scripts/generate_museo_glb_v16.js`).
  * Sin embargo, un archivo `.glb` por sí solo es únicamente geometría y colores:
@@ -30,7 +30,7 @@
  *   5. Escucha los clics del ratón en PC filtrando arrastres de cámara y
  *      subiendo por el árbol 3D para disparar la ficha cultural correspondiente.
  *
- * 🧠 CONCEPTOS CLAVE QUE VAS A APRENDER AQUÍ:
+ * CONCEPTOS CLAVE QUE VAS A APRENDER AQUÍ:
  * - React hooks: `useRef` (guardar referencias sin re-renderizar) y `useEffect`
  *   con función de limpieza (`return () => ...`) para evitar fugas de memoria.
  * - React Three Fiber (`@react-three/fiber`): `useThree()` para acceder al
@@ -50,7 +50,7 @@
  *     * Burbujeo manual en el grafo 3D (`curr = curr.parent`) y filtro de arrastre
  *       (`e.delta > 8`) para convivir en paz con `OrbitControls`.
  *
- * 🔗 ¿CÓMO SE CONECTA CON EL RESTO DEL PROYECTO?
+ * ¿CÓMO SE CONECTA CON EL RESTO DEL PROYECTO?
  * - Lo renderiza `StaticMuseum` dentro de `src/components/MuseumScene.jsx`
  *   envuelto en `<Suspense fallback={null}>`, pasándole los callbacks
  *   `onSelectArtwork`, `registerMesh` y `unregisterMesh`.

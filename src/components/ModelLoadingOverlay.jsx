@@ -1,12 +1,12 @@
 /**
  * ============================================================================
- * 🎬 EPISODIO: Pantalla de Carga del Modelo 3D (ModelLoadingOverlay.jsx)
+ * EPISODIO: Pantalla de Carga del Modelo 3D (ModelLoadingOverlay.jsx)
  * ============================================================================
  *
  * ¡Hola! En este archivo construimos la **pantalla de carga** de BiblioVR
  * (Museo Virtual Wixárika).
  *
- * 📌 ¿Qué hace este archivo y por qué existe?
+ * ¿Qué hace este archivo y por qué existe?
  * El edificio 3D del museo es un archivo `.glb` que pesa alrededor de 16 MB.
  * Si un visitante en la biblioteca abre la app con una conexión algo lenta y
  * no mostramos nada mientras se descarga, vería una pantalla negra pensando
@@ -15,7 +15,7 @@
  * un spinner girando, cuántos megabytes (MB) van descargados y una barra de
  * progreso animada. En cuanto el modelo termina de bajar, desaparece solo.
  *
- * 🧠 Conceptos clave que aprendes aquí:
+ * Conceptos clave que aprendes aquí:
  * - **Custom Hooks en React**: cómo consumir `useMuseumModelProgress()` para
  *   reaccionar automáticamente cada vez que cambia el avance de una descarga.
  * - **Renderizado condicional con retorno temprano (`if (done) return null`)**:
@@ -30,7 +30,7 @@
  * - **Tailwind CSS**: utilidades para capas fijas a pantalla completa
  *   (`fixed inset-0`), flexbox, animaciones (`animate-spin`) y transiciones.
  *
- * 🔗 ¿Cómo se conecta con el resto del proyecto?
+ * ¿Cómo se conecta con el resto del proyecto?
  * - Se importa y renderiza en `src/App.jsx` cuando el visitante entra a una
  *   experiencia (`{experience !== null && <ModelLoadingOverlay />}`).
  * - Obtiene su estado en tiempo real del servicio

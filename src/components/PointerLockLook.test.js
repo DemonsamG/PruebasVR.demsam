@@ -1,6 +1,6 @@
 /**
  * ============================================================================
- * 🎬 EPISODIO TUTORIAL: Probando la cámara tipo videojuego (PointerLockLook)
+ * EPISODIO TUTORIAL: Probando la cámara tipo videojuego (PointerLockLook)
  * Archivo: src/components/PointerLockLook.test.js
  * Proyecto: Museo Virtual Wixárika (BiblioVR)
  * ============================================================================

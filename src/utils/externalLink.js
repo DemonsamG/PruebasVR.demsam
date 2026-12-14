@@ -1,5 +1,5 @@
 /* ============================================================================
- * 🎬 EPISODIO: Cómo abrir enlaces externos de forma segura desde una app 3D/VR
+ * EPISODIO: Cómo abrir enlaces externos de forma segura desde una app 3D/VR
  * Archivo: src/utils/externalLink.js
  * Proyecto: Museo Virtual Wixárika (BiblioVR)
  * ============================================================================

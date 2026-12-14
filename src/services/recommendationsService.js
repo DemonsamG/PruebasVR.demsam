@@ -1,12 +1,12 @@
 /*
  * ============================================================================
- * 🎬 EPISODIO: Filtros y formato de recomendaciones — src/services/recommendationsService.js
+ * EPISODIO: Filtros y formato de recomendaciones — src/services/recommendationsService.js
  * ============================================================================
  *
  * ¡Hola! En este episodio vas a conocer un tipo de archivo muy querido por todo
  * programador: un módulo de "funciones puras".
  *
- * 📌 ¿QUÉ HACE ESTE ARCHIVO Y POR QUÉ EXISTE?
+ * ¿QUÉ HACE ESTE ARCHIVO Y POR QUÉ EXISTE?
  * Dentro de BiblioVR / Museo Virtual Wixárika, cada pabellón o estación cultural
  * recomienda libros relacionados con la cosmovisión, arte y tradición wixárika.
  * Este archivo concentra toda la lógica para:
@@ -16,7 +16,7 @@
  *   4. Generar etiquetas humanas de disponibilidad ("1 ejemplar disponible", etc.).
  *   5. Adaptar los datos a una versión minimalista para leer cómodamente en VR.
  *
- * 🧠 CONCEPTOS CLAVE QUE APRENDERÁS AQUÍ:
+ * CONCEPTOS CLAVE QUE APRENDERÁS AQUÍ:
  * - Funciones puras: reciben datos, devuelven un resultado nuevo y NUNCA modifican
  *   los arreglos originales ni dependen de variables globales. ¡Son facilísimas de probar!
  * - Valores por defecto en parámetros (`books = []`, `query = ''`): evitan fallos si
@@ -28,7 +28,7 @@
  * - Normalización de datos (fallback entre campos en inglés y español): útil cuando
  *   coexisten registros de Supabase (`titulo`, `autor`) y modelos de la escena 3D (`title`, `author`).
  *
- * 🔗 ¿CÓMO SE CONECTA CON EL RESTO DE BIBLIOVR?
+ * ¿CÓMO SE CONECTA CON EL RESTO DE BIBLIOVR?
  * - Lo utilizan los paneles de recomendaciones bibliográficas en la escena 3D y la UI lateral.
  * - Trabaja sobre los libros obtenidos por `bookService.js` o el catálogo local.
  * - Cuenta con pruebas unitarias automatizadas para verificar cada regla de filtrado y texto.

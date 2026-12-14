@@ -1,5 +1,5 @@
 /* ============================================================================
- * 🎬 EPISODIO: Cómo crear un Custom Hook en React para detectar Realidad Virtual
+ * EPISODIO: Cómo crear un Custom Hook en React para detectar Realidad Virtual
  * Archivo: src/hooks/useWebXR.js
  * Proyecto: Museo Virtual Wixárika (BiblioVR)
  * ============================================================================

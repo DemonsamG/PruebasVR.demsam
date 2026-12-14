@@ -1,5 +1,5 @@
 /* ============================================================================
- * 🎬 EPISODIO: Cámara 360° desde el centro del museo (Yaw, Pitch y OrbitControls)
+ * EPISODIO: Cámara 360° desde el centro del museo (Yaw, Pitch y OrbitControls)
  * Archivo: src/utils/viewerCenter.js
  * Proyecto: Museo Virtual Wixárika (BiblioVR)
  * ============================================================================

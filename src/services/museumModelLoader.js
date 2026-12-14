@@ -1,6 +1,6 @@
 /*
  * ============================================================================
- * 🎬 EPISODIO: Descarga con progreso real del museo 3D — src/services/museumModelLoader.js
+ * EPISODIO: Descarga con progreso real del museo 3D — src/services/museumModelLoader.js
  * ============================================================================
  *
  * ¡Hola! Este episodio es oro puro de ingeniería frontend con React + Three.js.
@@ -8,7 +8,7 @@
  * mostrar una barra de progreso REAL byte por byte, e integrarlo de forma limpia
  * con `<Suspense>` y `useSyncExternalStore` de React 18+.
  *
- * 📌 ¿QUÉ HACE ESTE ARCHIVO Y POR QUÉ EXISTE?
+ * ¿QUÉ HACE ESTE ARCHIVO Y POR QUÉ EXISTE?
  * El edificio completo del Museo Virtual Wixárika vive en un archivo binario 3D
  * llamado `museo_wixarika_v16.glb` (~16 MB). Cuando un visitante entra desde el Wi-Fi
  * de la biblioteca o un celular con señal lenta, la descarga puede tardar varios
@@ -28,7 +28,7 @@
  *      hacemos fallback automático a la URL directa original para que el museo nunca
  *      deje de cargar.
  *
- * 🧠 CONCEPTOS CLAVE QUE APRENDERÁS AQUÍ:
+ * CONCEPTOS CLAVE QUE APRENDERÁS AQUÍ:
  * - `useSyncExternalStore` (React 18+): hook oficial para conectar un estado que vive
  *   FUERA de React (un almacén singleton en un módulo) con componentes de React.
  * - Patrón Singleton + Idempotencia: evitar que llamar `startMuseumModelDownload()`
@@ -42,7 +42,7 @@
  * - Cache busting (`?v=16.14`): truco de URL para forzar al navegador a descargar el
  *   nuevo `.glb` cada vez que se regenera con `scripts/generate_museo_glb_v16.js`.
  *
- * 🔗 ¿CÓMO SE CONECTA CON EL RESTO DE BIBLIOVR?
+ * ¿CÓMO SE CONECTA CON EL RESTO DE BIBLIOVR?
  * - `useMuseumModelUrl()` se llama dentro del componente 3D del museo envuelto en `<Suspense>`,
  *   y su resultado se pasa a `useGLTF(url)` de `@react-three/drei`.
  * - `useMuseumModelProgress()` lo usa la pantalla de carga para pintar la barra de avance.
@@ -202,7 +202,7 @@ export function startMuseumModelDownload() {
  * Para usar dentro de un componente bajo <Suspense>: devuelve la URL del modelo cuando ya
  * terminó de descargarse; mientras tanto suspende.
  *
- * 🎓 ¿Cómo funciona la magia de `<Suspense>` en React?
+ * ¿Cómo funciona la magia de `<Suspense>` en React?
  * Cuando un componente (o un hook que usa) lanza (`throw`) una Promesa en lugar de un Error,
  * React la atrapa, muestra el `fallback` del `<Suspense>` más cercano (por ejemplo el
  * indicador de carga) y, apenas esa Promesa se resuelve, vuelve a renderizar el componente.

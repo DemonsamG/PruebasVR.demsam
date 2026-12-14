@@ -1,6 +1,6 @@
 /**
  * ============================================================================
- * 🎬 EPISODIO TUTORIAL: Pruebas de WebXR y Sensores de Orientación
+ * EPISODIO TUTORIAL: Pruebas de WebXR y Sensores de Orientación
  * Archivo: src/services/webxrService.test.js
  * Proyecto: Museo Virtual Wixárika (BiblioVR)
  * ============================================================================
@@ -9,7 +9,7 @@
  * hardware del navegador (como un visor Meta Quest o el giroscopio de un
  * celular) ¡sin necesidad de tener un visor conectado a tu computadora!
  *
- * 📌 ¿QUÉ HACE ESTE ARCHIVO Y POR QUÉ EXISTE?
+ * ¿QUÉ HACE ESTE ARCHIVO Y POR QUÉ EXISTE?
  * El Museo Virtual Wixárika se abre tanto en computadoras comunes (que NO
  * tienen soporte WebXR) como en visores VR y celulares con giroscopio.
  * `WebXRService` es el servicio que le pregunta al navegador si existe VR
@@ -21,7 +21,7 @@
  *   3. Si el navegador no exige permiso explícito para el giroscopio (todo lo
  *      que no sea iOS Safari 13+), concede el acceso automáticamente (`true`).
  *
- * 🧠 CONCEPTOS CLAVE QUE VAS A APRENDER AQUÍ:
+ * CONCEPTOS CLAVE QUE VAS A APRENDER AQUÍ:
  * - Mocking con `vi.fn()` en Vitest: cómo crear una función "espía/falsa" que
  *   finge responder una Promesa resuelta (`mockResolvedValue(true)`) y además
  *   recuerda con qué argumentos fue llamada (`.toHaveBeenCalledWith(...)`).
@@ -31,7 +31,7 @@
  *   buena práctica esencial cuando modificamos objetos globales como `navigator`.
  * - `async / await`: probar métodos asíncronos que devuelven Promesas.
  *
- * 🔗 ¿CÓMO SE CONECTA CON EL RESTO DEL PROYECTO?
+ * ¿CÓMO SE CONECTA CON EL RESTO DEL PROYECTO?
  * - Valida directamente los métodos `checkVRSupport` y `requestOrientationPermission`
  *   de `src/services/webxrService.js`.
  * - Garantiza que los botones de entrada a modo VR y control por movimiento en

@@ -1,5 +1,5 @@
 /* ============================================================================
- * 🎬 EPISODIO: Detectar capacidades VR en cualquier dispositivo (WebXR, Android, iOS)
+ * EPISODIO: Detectar capacidades VR en cualquier dispositivo (WebXR, Android, iOS)
  * Archivo: src/utils/vrSupport.js
  * Proyecto: Museo Virtual Wixárika (BiblioVR)
  * ============================================================================

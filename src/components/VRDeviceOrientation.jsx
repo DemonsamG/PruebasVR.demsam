@@ -1,6 +1,6 @@
 /**
  * ============================================================================
- * 🎬 EPISODIO TUTORIAL: Giroscopio de Celular a Cámara 3D en VR (Cuaterniones y Calibración)
+ * EPISODIO TUTORIAL: Giroscopio de Celular a Cámara 3D en VR (Cuaterniones y Calibración)
  * Archivo: src/components/VRDeviceOrientation.jsx
  * Proyecto: Museo Virtual Wixárika (BiblioVR)
  * ============================================================================

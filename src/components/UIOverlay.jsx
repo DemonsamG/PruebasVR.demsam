@@ -1,6 +1,6 @@
 /*
  * ============================================================================
- * 🎬 EPISODIO: src/components/UIOverlay.jsx — EL PANEL FLOTANTE (HUD 2D/VR)
+ * EPISODIO: src/components/UIOverlay.jsx — EL PANEL FLOTANTE (HUD 2D/VR)
  * ============================================================================
  * ¡Hola y bienvenido a este tutorial código por código!
  *

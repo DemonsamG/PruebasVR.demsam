@@ -1,13 +1,13 @@
 /*
  * ============================================================================
- * 🎬 EPISODIO: WebXR, Giroscopio y Pantalla Completa — src/services/webxrService.js
+ * EPISODIO: WebXR, Giroscopio y Pantalla Completa — src/services/webxrService.js
  * ============================================================================
  *
  * ¡Hola! En este episodio vamos a descubrir cómo una página web normal se
  * comunica con el hardware del dispositivo del visitante dentro de BiblioVR /
  * Museo Virtual Wixárika.
  *
- * 📌 ¿QUÉ HACE ESTE ARCHIVO Y POR QUÉ EXISTE?
+ * ¿QUÉ HACE ESTE ARCHIVO Y POR QUÉ EXISTE?
  * Los visitantes del museo pueden entrar desde una computadora de la biblioteca,
  * un celular Android, un iPhone/iPad o un visor de Realidad Virtual (como Meta Quest).
  * Cada uno de esos dispositivos tiene reglas distintas del navegador para:
@@ -17,7 +17,7 @@
  * Este archivo encapsula esas tres tareas en un solo objeto llamado `WebXRService`,
  * evitando repetir comprobaciones de compatibilidad por toda la aplicación.
  *
- * 🧠 CONCEPTOS CLAVE QUE APRENDERÁS AQUÍ:
+ * CONCEPTOS CLAVE QUE APRENDERÁS AQUÍ:
  * - WebXR Device API (`navigator.xr`): estándar web para conectar visores VR/AR.
  * - `async` / `await` y `try` / `catch`: cómo esperar respuestas asíncronas del
  *   navegador sin congelar la interfaz y sin que un error rompa toda la app.
@@ -28,7 +28,7 @@
  * - Encadenamiento opcional (`?.`): leer propiedades profundas sin provocar errores
  *   cuando alguna parte intermedia es `null` o `undefined`.
  *
- * 🔗 ¿CÓMO SE CONECTA CON EL RESTO DE BIBLIOVR?
+ * ¿CÓMO SE CONECTA CON EL RESTO DE BIBLIOVR?
  * - Se re-exporta desde `src/services/index.js`.
  * - Lo consumen los botones de entrada a modo VR, sensores móviles y controles
  *   de pantalla completa en la interfaz del museo.

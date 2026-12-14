@@ -1,14 +1,14 @@
 /**
  * ============================================================================
- * 🎬 EPISODIO TUTORIAL: CATÁLOGO CULTURAL Y POSICIONAMIENTO 3D DE OBRAS
+ * EPISODIO TUTORIAL: CATÁLOGO CULTURAL Y POSICIONAMIENTO 3D DE OBRAS
  * Archivo: src/components/wixarika/wixarikaArtworksData.js
  * Proyecto: Museo Virtual Wixárika (BiblioVR)
  * ============================================================================
  *
- * 👋 ¡Bienvenidas y bienvenidos! En este archivo vas a aprender cómo se organiza
+ * ¡Bienvenidas y bienvenidos! En este archivo vas a aprender cómo se organiza
  * toda la información cultural y espacial de las piezas interactivas del museo.
  *
- * 🎯 ¿QUÉ HACE ESTE ARCHIVO Y POR QUÉ EXISTE EN BIBLIOVR?
+ * ¿QUÉ HACE ESTE ARCHIVO Y POR QUÉ EXISTE EN BIBLIOVR?
  * En lugar de escribir los títulos, descripciones, rutas de imágenes y posiciones
  * 3D regados por todos los componentes visuales, aquí concentramos la "fuente
  * única de verdad" (catálogo maestro) del acervo del museo:
@@ -20,7 +20,7 @@
  *      objeto 3D que tocó o miró el visitante, y para calcular en qué coordenada
  *      y ángulo exacto debe flotar la ficha informativa 3D (modal).
  *
- * 🧠 CONCEPTOS CLAVE QUE APRENDERÁS AQUÍ DESDE CERO:
+ * CONCEPTOS CLAVE QUE APRENDERÁS AQUÍ DESDE CERO:
  *   - Módulos ES (`import` / `export`) para compartir datos y funciones entre archivos.
  *   - Arreglos (`[]`), objetos (`{}`), funciones flecha (`=>`) y operador spread (`...`).
  *   - Búsqueda segura en arreglos con `.find()` y encadenamiento opcional (`?.`).
@@ -29,7 +29,7 @@
  *     panel 3D siempre de frente hacia el centro del museo.
  *   - Adaptación ergonómica de distancias entre pantalla de PC y visor VR (WebXR).
  *
- * 🔗 ¿CÓMO SE CONECTA CON EL RESTO DEL PROYECTO?
+ * ¿CÓMO SE CONECTA CON EL RESTO DEL PROYECTO?
  *   - Importa `ARTWORK_SOURCES` desde `./referencesData.js` para ligar cada obra
  *     con sus fuentes bibliográficas verificadas (INAH, INPI, Chapela, etc.).
  *   - Se reexporta desde `src/components/wixarika/index.js` para facilitar imports.

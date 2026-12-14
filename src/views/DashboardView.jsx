@@ -1,6 +1,6 @@
 /*
  * ============================================================================
- * 🎬 EPISODIO: src/views/DashboardView.jsx — EL TABLERO DEL ADMINISTRADOR
+ * EPISODIO: src/views/DashboardView.jsx — EL TABLERO DEL ADMINISTRADOR
  * ============================================================================
  * ¡Hola y bienvenido a este episodio del Portal Administrativo de BiblioVR!
  *

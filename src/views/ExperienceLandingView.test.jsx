@@ -1,6 +1,6 @@
 /**
  * ============================================================================
- * 🎬 EPISODIO TUTORIAL: Probando el Selector de Experiencias (VR vs 2D) y Soporte iOS/WebXR
+ * EPISODIO TUTORIAL: Probando el Selector de Experiencias (VR vs 2D) y Soporte iOS/WebXR
  * Archivo: src/views/ExperienceLandingView.test.jsx
  * Proyecto: Museo Virtual Wixárika (BiblioVR)
  * ============================================================================

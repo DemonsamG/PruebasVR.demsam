@@ -1,5 +1,5 @@
 /* ============================================================================
- * 🎬 EPISODIO: Centralizando todo el control de la escena VR en un Custom Hook
+ * EPISODIO: Centralizando todo el control de la escena VR en un Custom Hook
  * Archivo: src/hooks/useVRControls.js
  * Proyecto: Museo Virtual Wixárika (BiblioVR)
  * ============================================================================
