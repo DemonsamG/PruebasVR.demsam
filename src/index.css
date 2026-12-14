@@ -1,98 +1,284 @@
+/*
+ * ============================================================================
+ * EPISODIO: ESTILOS GLOBALES, PANTALLA COMPLETA 3D/VR Y GLASSMORPHISM
+ * Archivo: src/index.css
+ * Proyecto: Museo Virtual Wixárika (BiblioVR)
+ * ============================================================================
+ *
+ * ¡Hola y bienvenidos! En este episodio vamos a construir la base visual de
+ * toda nuestra aplicación BiblioVR. Aunque gran parte de los estilos de los
+ * componentes se escriben con clases de Tailwind CSS, toda app 3D y de Realidad
+ * Virtual necesita reglas globales muy precisas para que el navegador móvil
+ * (especialmente iOS Safari y visores tipo Cardboard) no arruine la inmersión
+ * haciendo zoom accidental, rebotes de scroll o dejando bordes blancos.
+ *
+ * ¿POR QUÉ EXISTE ESTE ARCHIVO?
+ * 1. Activa Tailwind CSS en todo el proyecto.
+ * 2. Bloquea comportamientos nativos molestos en celular (scroll elástico,
+ *    zoom por pellizco sobre el canvas 3D, selección accidental de texto y
+ *    retrasos al tocar botones).
+ * 3. Define utilidades visuales reutilizables con estilo "glassmorphism"
+ *    (cristal esmerilado semitransparente) para los paneles flotantes sobre la
+ *    escena 3D.
+ * 4. Estiliza la línea negra central del modo visor VR estereoscópico.
+ *
+ * CONCEPTOS CLAVE DE CSS QUE APRENDERÁS AQUÍ:
+ * - Directivas `@tailwind` (base, components, utilities).
+ * - Reset universal con `*` y `box-sizing: border-box`.
+ * - Unidades modernas de altura de pantalla móvil (`100%`, `-webkit-fill-available`, `100dvh`).
+ * - Control táctil con `touch-action` y `overscroll-behavior`.
+ * - Efecto vidrio esmerilado con `backdrop-filter: blur(...)` y colores `rgba(...)`.
+ * - Pseudo-clases interactivas (`:hover`, `:active`) y transiciones suaves (`cubic-bezier`).
+ * - Capas visuales (`position: fixed`, `z-index`, `pointer-events: none`).
+ *
+ * ¿CÓMO SE CONECTA CON EL RESTO DEL PROYECTO?
+ * Se importa una única vez en `src/main.jsx` (`import './index.css'`), y desde
+ * ahí sus reglas y clases (`.glass-panel`, `.glass-btn`, `.vr-center-divider`)
+ * quedan disponibles para `App.jsx` y todos los componentes 2D/3D/VR.
+ * ============================================================================
+ */
+
+/*
+ * ----------------------------------------------------------------------------
+ * SECCIÓN 1: DIRECTIVAS DE TAILWIND CSS
+ * ----------------------------------------------------------------------------
+ * Tailwind CSS funciona en 3 capas que PostCSS reemplaza al compilar:
+ */
+
+/* 1) `base`: estilos de reinicio (Preflight) para normalizar márgenes, fuentes
+      y elementos HTML entre Chrome, Safari, Firefox y Edge. */
 @tailwind base;
+
+/* 2) `components`: clases compuestas reutilizables definidas por Tailwind o plugins. */
 @tailwind components;
+
+/* 3) `utilities`: todas las clases atómicas que usamos en JSX (como `flex`, `p-4`,
+      `text-white`, `rounded-xl`, etc.). */
 @tailwind utilities;
 
+/*
+ * ----------------------------------------------------------------------------
+ * SECCIÓN 2: RESET UNIVERSAL (`*`)
+ * ----------------------------------------------------------------------------
+ * El selector `*` apunta a absolutamente TODOS los elementos HTML de la página.
+ */
 * {
+  /* `border-box` hace que el `padding` y el `border` se incluyan DENTRO del
+     ancho y alto que especifiquemos. Así un elemento de `width: 200px` siempre
+     mide exactamente 200px y nunca se desborda por sorpresa. */
   box-sizing: border-box;
+  /* Quitamos márgenes externos por defecto que traen etiquetas como `body`, `h1` o `p`. */
   margin: 0;
+  /* Quitamos rellenos internos por defecto (por ejemplo en listas `ul` u otros elementos). */
   padding: 0;
+  /* En navegadores móviles basados en WebKit (Safari iOS y Chrome Android),
+     quita el recuadro gris/azul semitransparente que parpadea al tocar un botón. */
   -webkit-tap-highlight-color: transparent;
 }
 
+/*
+ * ----------------------------------------------------------------------------
+ * SECCIÓN 3: CONTENEDORES RAÍZ A PANTALLA COMPLETA (`html`, `body`, `#root`)
+ * ----------------------------------------------------------------------------
+ * Para que el lienzo 3D del museo ocupe exactamente el 100% de la pantalla sin
+ * barras de scroll ni desplazamientos raros, configuramos los 3 contenedores
+ * que envuelven toda la app: `html`, `body` y el `<div id="root">` de React.
+ */
 html, body, #root {
+  /* Ocupa todo el ancho disponible de la ventana o pantalla del teléfono. */
   width: 100%;
+  /* Altura base clásica: 100% del contenedor padre (respaldo universal). */
   height: 100%;
+  /* Truco específico para Safari en iOS antiguos: llena el alto visible real
+     respetando las barras superior/inferior del navegador. */
   height: -webkit-fill-available;
+  /* Unidad moderna CSS (`dvh` = Dynamic Viewport Height): se ajusta en tiempo
+     real cuando la barra de direcciones del celular aparece o se oculta. Al ir
+     al final, los navegadores modernos la usan y los viejos ignoran esta línea
+     quedándose con las dos anteriores (cascada CSS). */
   height: 100dvh;
+  /* Oculta cualquier contenido que sobresalga y elimina las barras de scroll
+     nativas de la ventana principal (la cámara 3D es quien se mueve). */
   overflow: hidden;
+  /* Fondo negro puro: evita destellos blancos mientras carga el museo 3D y
+     combina perfecto con el modo visor VR oscuro. */
   background-color: #000000;
+  /* Pila de fuentes del sistema operativo: usa la tipografía nativa y legible
+     de cada dispositivo (San Francisco en Apple, Segoe UI en Windows, Roboto en Android)
+     sin tener que descargar archivos de fuentes pesados. */
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  /* Evita que el usuario seleccione texto sin querer mientras arrastra el dedo
+     o el ratón para rotar la cámara dentro del museo 3D. */
   user-select: none;
+  /* Prefijo de compatibilidad para Safari / WebKit de la misma regla anterior. */
   -webkit-user-select: none;
-  /* iOS Safari: sin rebote ni arrastre de la página (desplazaba y descentraba la vista 3D) */
+  /* iOS Safari: sin rebote ni arrastre de la página (desplazaba y descentraba la vista 3D).
+     `overscroll-behavior: none` desactiva el efecto elástico ("pull-to-refresh"
+     o rebote al llegar al borde) para mantener firme la experiencia inmersiva. */
   overscroll-behavior: none;
 }
 
+/*
+ * ----------------------------------------------------------------------------
+ * SECCIÓN 4: ANCLAJE FIJO DEL `body`
+ * ----------------------------------------------------------------------------
+ * En dispositivos móviles, incluso con `overflow: hidden`, el navegador puede
+ * intentar desplazar ligeramente el `body`. Fijarlo evita ese problema.
+ */
 body {
+  /* Saca el `body` del flujo con scroll y lo clava directamente a la ventana. */
   position: fixed;
+  /* Atajo moderno que equivale a `top: 0; right: 0; bottom: 0; left: 0;`:
+     estira el `body` exactamente de borde a borde de la pantalla. */
   inset: 0;
 }
 
+/*
+ * ----------------------------------------------------------------------------
+ * SECCIÓN 5: CONTROL TÁCTIL DEL LIENZO 3D (`canvas`)
+ * ----------------------------------------------------------------------------
+ * Three.js / React Three Fiber dibujan el museo dentro de una etiqueta `<canvas>`.
+ */
 /* El lienzo 3D maneja todos los gestos (girar / pellizcar) sin que el navegador haga zoom */
 canvas {
+  /* Le indica al navegador que NO interprete gestos táctiles (como desplazar o
+     hacer pinch-to-zoom sobre la página) cuando el usuario toca el `<canvas>`.
+     Así todos los eventos de dedo pasan íntegros a nuestros controles 3D. */
   touch-action: none;
 }
 
+/*
+ * ----------------------------------------------------------------------------
+ * SECCIÓN 6: UTILIDADES DE GLASSMORPHISM (EFECTO CRISTAL ESMERILADO)
+ * ----------------------------------------------------------------------------
+ * Estas clases estilizan menús, barras y botones flotantes sobre el museo 3D,
+ * logrando un acabado moderno tipo "vidrio oscuro translúcido" con alto
+ * contraste para que las letras sean muy fáciles de leer.
+ */
 /* Glassmorphism helpers */
 .glass-panel {
+  /* Fondo azul pizarra muy oscuro (`#0f172a`) al 85% de opacidad: deja entrever
+     sutilmente el museo detrás sin sacrificar legibilidad del texto. */
   background: rgba(15, 23, 42, 0.85);
+  /* Desenfoca en 12 píxeles todo lo que esté DETRÁS del panel (el corazón del glassmorphism). */
   backdrop-filter: blur(12px);
+  /* Prefijo `-webkit-` obligatorio para que el desenfoque funcione en Safari (iOS y macOS). */
   -webkit-backdrop-filter: blur(12px);
+  /* Borde finísimo blanco casi transparente (12% opacidad) que simula el reflejo de luz en un vidrio. */
   border: 1px solid rgba(255, 255, 255, 0.12);
+  /* Sombra difusa profunda debajo del panel para dar sensación de elevación y separación del fondo 3D. */
   box-shadow: 0 8px 32px rgba(0, 0, 0, 0.45);
 }
 
+/* Estilo base para botones translúcidos con efecto vidrio */
 .glass-btn {
+  /* Fondo azul grisáceo oscuro (`#1e293b`) al 80% de opacidad. */
   background: rgba(30, 41, 59, 0.8);
+  /* Desenfoque suave de 8px de lo que se ve a través del botón. */
   backdrop-filter: blur(8px);
+  /* Compatibilidad del desenfoque para Safari / WebKit. */
   -webkit-backdrop-filter: blur(8px);
+  /* Borde sutil translúcido para delinear el botón sobre fondos oscuros o claros. */
   border: 1px solid rgba(255, 255, 255, 0.12);
+  /* Color del texto e íconos: blanco muy suave (`#f8fafc`) para alto contraste. */
   color: #f8fafc;
+  /* Cambia el cursor del ratón a la "manita" indicando que es un elemento clickeable. */
   cursor: pointer;
+  /* Flexbox en línea: permite centrar fácilmente un ícono + texto lado a lado. */
   display: inline-flex;
+  /* Centra verticalmente el ícono y la etiqueta dentro del botón. */
   align-items: center;
+  /* Centra horizontalmente el contenido dentro del botón. */
   justify-content: center;
+  /* Separación limpia de 8px entre el ícono y el texto del botón. */
   gap: 8px;
+  /* Esquinas suavemente redondeadas de 10px. */
   border-radius: 10px;
+  /* Tamaño de letra compacto y nítido para controles secundarios. */
   font-size: 13px;
+  /* Peso semi-negrita (`600`) para reforzar la legibilidad. */
   font-weight: 600;
+  /* Anima suavemente cualquier cambio (color, borde, sombra, posición) durante
+     0.2 segundos con una curva de aceleración natural estilo Material Design. */
   transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
+/* Estado `:hover`: se aplica cuando el usuario pasa el cursor por encima del botón */
 .glass-btn:hover {
+  /* Tinte azul cielo translúcido (`#38bdf8` al 20%) para dar respuesta visual inmediata. */
   background: rgba(56, 189, 248, 0.2);
+  /* Ilumina el borde en azul cielo al 50% de opacidad. */
   border-color: rgba(56, 189, 248, 0.5);
+  /* Levanta el botón 1 píxel hacia arriba, dando sensación táctil de flotación. */
   transform: translateY(-1px);
 }
 
+/* Estado `:active`: se aplica justo en el instante en que el botón está siendo presionado */
 .glass-btn:active {
+  /* Hunde el botón 1 píxel hacia abajo, simulando el clic físico de un botón real. */
   transform: translateY(1px);
 }
 
+/* Clase modificadora `.active`: representa un botón que permanece "seleccionado" o encendido */
 .glass-btn.active {
+  /* Fondo azul cielo intenso y sólido (`#0284c7`) para destacar la opción activa. */
   background: #0284c7;
+  /* Borde celeste brillante (`#38bdf8`) para reforzar el estado seleccionado. */
   border-color: #38bdf8;
+  /* Texto blanco puro para máximo contraste sobre el azul sólido. */
   color: #ffffff;
+  /* Resplandor exterior (glow) azul cielo alrededor del botón activo. */
   box-shadow: 0 0 14px rgba(56, 189, 248, 0.4);
 }
 
+/*
+ * ----------------------------------------------------------------------------
+ * SECCIÓN 7: LÍNEA DIVISORIA DEL VISOR VR ESTEREOSCÓPICO (CARDBOARD)
+ * ----------------------------------------------------------------------------
+ * Cuando el celular se coloca dentro de unas gafas VR tipo Google Cardboard, la
+ * pantalla se divide en dos mitades (ojo izquierdo y ojo derecho). Esta línea
+ * negra fina en el centro ayuda a alinear el teléfono con el tabique del visor
+ * y evita que la luz de un ojo se filtre visualmente hacia el otro.
+ */
 /* Visor VR Center Divider Line */
 .vr-center-divider {
+  /* Se mantiene fija en la pantalla sin importar qué haya debajo. */
   position: fixed;
+  /* Empieza desde el borde superior exacto (0px). */
   top: 0;
+  /* Se ubica exactamente a la mitad horizontal (50%) de la pantalla. */
   left: 50%;
+  /* Grosor fino de 3 píxeles. */
   width: 3px;
+  /* Recorre el 100% de la altura de la pantalla, de arriba a abajo. */
   height: 100%;
+  /* Color negro puro para separar limpiamente ambas imágenes estéreo. */
   background: #000000;
+  /* Sombra negra difuminada a los lados para suavizar la transición entre ambos ojos. */
   box-shadow: 0 0 8px rgba(0, 0, 0, 0.9);
+  /* Como `left: 50%` alinea el borde izquierdo de la línea al centro, la movemos
+     media anchura propia (`-50%`) hacia la izquierda para que quede centrada al píxel. */
   transform: translateX(-50%);
+  /* Crucial: hace que los clics y toques "atraviesen" esta línea sin bloquear
+     los elementos o botones que estén debajo de ella. */
   pointer-events: none;
+  /* Nivel de apilamiento altísimo (`99998`) para dibujarse por encima del canvas
+     3D y de casi toda la interfaz cuando el visor VR está activo. */
   z-index: 99998;
 }
 
+/*
+ * ----------------------------------------------------------------------------
+ * SECCIÓN 8: OPTIMIZACIÓN TÁCTIL PARA BOTONES Y ENLACES EN MÓVILES
+ * ----------------------------------------------------------------------------
+ * Aplica a todos los `<button>`, elementos con `role="button"` y enlaces `<a>`.
+ */
 /* iOS Safari: evitar el zoom por doble toque y el retraso de 300 ms en botones */
 button,
 [role='button'],
 a {
+  /* `manipulation` permite gestos estándar pero desactiva el doble toque para
+     hacer zoom. Gracias a esto, iOS Safari responde al instante al tocar un
+     botón en lugar de esperar ~300ms a ver si el usuario iba a hacer doble tap. */
   touch-action: manipulation;
 }
