@@ -19,3 +19,55 @@ Thumbs.db
 .idea/
 *.swp
 *.swo
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Office temporary files
+~$*
+*.tmp
+
+# Documentación de proceso y entregas académicas
+CONTEXTO_PROYECTO_MUSEO_VR.md
+DOCUMENTACION_INTEGRACION_SUPABASE_FRONTEND.md
+ENTREGABLE_SPRINT_5.md
+Documentacion_Integracion_Supabase_Frontend.docx
+ESPECIFICACION_TECNICA_DASHBOARD_Y_MODELO_V14.docx
+Vistas_Modelo_3D_Museo_Wixarika.docx
+actividades-preliminares/
+imgsParaArchivo/
+openspec/
+specs/
+
+# Scripts de generación obsoletos (solo v16 se mantiene)
+scripts/generate_museo_glb.js
+scripts/generate_museo_glb_v1.js
+scripts/generate_museo_glb_v2.js
+scripts/generate_museo_glb_v3.js
+scripts/generate_museo_glb_v5.js
+scripts/generate_museo_glb_v7.js
+scripts/generate_museo_glb_v8.js
+scripts/generate_museo_glb_v9.js
+scripts/generate_museo_glb_v10.js
+scripts/generate_museo_glb_v12.js
+scripts/generate_museo_glb_v14.js
+scripts/generate_museo_glb_v14.py
+scripts/generate_museo_glb_v15.js
+scripts/compare_v3_v4.cjs
+scripts/generate_documento_entrega_docx.py
+scripts/generate_food_labels_v12.py
+scripts/generate_vistas_docx.py
+
+# GLB de prueba en raíz (el GLB real va en public/)
+AnimacionBochoProyectoFinal.glb
+
+# Páginas HTML de prueba
+app.html
+vr.html
+
+# Instrucciones para agentes de IA
+AGENTS.md
+CLAUDE.md
+

@@ -1,26 +1,16 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="es">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, shrink-to-fit=no, viewport-fit=cover" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-    <meta name="apple-mobile-web-app-title" content="Bocho VR" />
+    <meta name="theme-color" content="#0B1A30" />
+    <meta name="apple-mobile-web-app-title" content="Museo Wixárika VR" />
     <meta name="mobile-web-app-capable" content="yes" />
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%2338bdf8'><path d='M3 7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-4.5l-2-2.5-2 2.5H5a2 2 0 0 1-2-2V7z'/></svg>" />
-    <title>Bocho 3D & VR - React Three Fiber</title>
+    <title>Museo Virtual Wixárika - Experiencia 3D y VR</title>
 
-    <!-- WebXR Polyfill: Habilita la deteccion automatica de Cardboard y el boton nativo VR en iPhone / iOS Safari -->
-    <script src="https://cdn.jsdelivr.net/npm/webxr-polyfill@latest/build/webxr-polyfill.min.js"></script>
-    <script>
-      // Se activa en navegadores sin WebXR nativo (como Safari en iPhone)
-      if (!navigator.xr && window.WebXRPolyfill) {
-        window.webxrPolyfill = new WebXRPolyfill({
-          cardboardMode: true
-        });
-        console.log('WebXR Polyfill activado para Cardboard en iOS');
-      }
-    </script>
   </head>
   <body>
     <div id="root"></div>
